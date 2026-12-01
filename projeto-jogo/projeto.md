@@ -27,8 +27,9 @@ de uso máximo. A tela tem proprietário único; não exige mutex entre tarefas.
 
 TFT: VCC/LED em 3V3, GND em G, CS PB12, RESET PB13, A0/DC PB14,
 SDA/MOSI PA7 e SCK PA5. Joystick: alimentação 3V3, VRY PA0, VRX PA1 e SW PC15.
-PA8 fica sem ligação. Por decisão do aluno em 24/11/2026, esta entrega não terá
-buzzer nem áudio; a arquitetura permanece com três tarefas.
+PA8 está reservado para PWM TIM1_CH1 do buzzer passivo, acionado por BC547.
+A montagem está pendente e o firmware padrão mantém o áudio desabilitado.
+O sequenciador opcional executa na tarefa de jogo; continuam três tarefas.
 
 O MCU usa HSI/PLL a 96 MHz, SPI1 nominal de 12 MHz e ADC1 com DMA circular.
 O tick HAL usa TIM4. Pinagem, imagem dos componentes e alimentação:
@@ -66,6 +67,8 @@ movimento antes de a tela estar pronta. ISR não desenha nem espera por SPI.
 - **game_renderer:** menu, HUD, tutorial, mapas e atualização parcial.
 - **app_game:** filas, tarefas e integração com HAL/FreeRTOS.
 - **st7735:** comunicação SPI, limites gráficos e timeout do periférico.
+- **game_audio / buzzer:** sequências não bloqueantes e PWM opcional em PA8/TIM1.
+- **app_perf:** máximos de duração dos trechos instrumentados, usando DWT.
 
 As máscaras constantes são usadas tanto para desenhar quanto para detectar
 colisão. Não existe uma segunda geometria visual independente.

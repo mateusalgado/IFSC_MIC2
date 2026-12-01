@@ -17,6 +17,7 @@ expected = {
     'SPI1.Direction':'SPI_DIRECTION_2LINES', 'PA5.Signal':'SPI1_SCK','PA7.Signal':'SPI1_MOSI',
     'PA0-WKUP.Signal':'ADCx_IN0','PA1.Signal':'ADCx_IN1', 'PC15-OSC32_OUT.GPIO_PuPd':'GPIO_PULLUP',
     'PB12.GPIO_Label':'CS','PB13.GPIO_Label':'RST','PB14.GPIO_Label':'DC',
+    'PA8.Signal':'GPIO_Output','PA8.GPIO_Label':'AUDIO_PWM',
     'ADC1.ClockPrescaler':'ADC_CLOCK_SYNC_PCLK_DIV4','ADC1.NbrOfConversion':'2',
     'ADC1.ContinuousConvMode':'ENABLE','ADC1.DMAContinuousRequests':'ENABLE',
     'Dma.ADC1.0.Mode':'DMA_CIRCULAR','Dma.ADC1.0.Instance':'DMA2_Stream0',
@@ -41,7 +42,9 @@ for value in ['RCC_OscInitStruct.OscillatorType=RCC_OSCILLATORTYPE_HSI;',
               'hadc1.Init.ClockPrescaler=ADC_CLOCK_SYNC_PCLK_DIV4;',
               'HAL_NVIC_SetPriority(DMA2_Stream0_IRQn,5,0);',
               'HAL_ADC_Start_DMA(&hadc1,(uint32_t*)ADC_buffer,64)',
-              'osKernelGetState()!=osKernelReady','App_Start();','vTaskDelete(NULL);']:
+              'osKernelGetState()!=osKernelReady','App_Start();','vTaskDelete(NULL);',
+              'Buzzer_Init();','Buzzer_Stop();',
+              'HAL_GPIO_WritePin(AUDIO_PWM_GPIO_Port,AUDIO_PWM_Pin,GPIO_PIN_RESET);']:
     assert value in compact, f'C initialization or bootstrap changed: {value}'
 channel=rank=None; pairs=[]
 for m in re.finditer(r'sConfig\.(Channel|Rank)\s*=\s*(\w+)\s*;|HAL_ADC_ConfigChannel\(',main):
@@ -61,4 +64,5 @@ for hook in ['vApplicationMallocFailedHook','vApplicationStackOverflowHook']:
     assert len(re.findall(r'void\s+'+hook+r'\s*\([^)]*\)\s*\{',sources))==1, hook
 for handler in ['SVC_Handler','PendSV_Handler','SysTick_Handler']:
     assert not re.search(r'void\s+'+handler+r'\s*\([^)]*\)\s*\{',sources), 'Kernel handlers must remain in FreeRTOS/CMSIS'
-print('CubeMX/source contract passed: HSI 96 MHz, SPI1, ADC ranks/DMA, IRQs, RTOS and preserved bootstrap/hooks.')
+assert 'TIM1' not in [v for k,v in settings.items() if re.fullmatch(r'Mcu.IP\d+', k)], 'TIM1 belongs to buzzer.c, not CubeMX'
+print('CubeMX/source contract passed: HSI 96 MHz, SPI1, ADC ranks/DMA, IRQs, RTOS, PA8 reserved for audio and preserved bootstrap/hooks.')

@@ -12,6 +12,14 @@ on:
 permissions:
   contents: read
 jobs:
+  script-de-bancada:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testar gravacao com programador simulado, sem USB
+        shell: powershell
+        run: ./projeto-jogo/tests/test_bancada.ps1
   regras-e-interface:
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -34,6 +42,18 @@ jobs:
         run: python3 projeto-jogo/scripts/build_base.py
       - name: Compilar o diagnostico opcional
         run: python3 projeto-jogo/scripts/build_base.py --diagnostic
+      - name: Compilar a variante com buzzer passivo
+        run: python3 projeto-jogo/scripts/build_base.py --audio
+      - name: Empacotar fontes, documentacao e tres firmwares
+        run: python3 projeto-jogo/scripts/pack_bench.py
+      - name: Disponibilizar pacote completo para outra bancada
+        uses: actions/upload-artifact@v4
+        with:
+          name: mic2-pacote-bancada
+          path: |
+            projeto-jogo/build/entrega/MIC2-bancada-2026-12-01.zip
+            projeto-jogo/build/entrega/MIC2-bancada-2026-12-01.zip.sha256
+          if-no-files-found: error
       - name: Disponibilizar firmware para teste
         uses: actions/upload-artifact@v4
         with:
@@ -51,4 +71,13 @@ jobs:
             projeto-jogo/build/diagnostico/diagnostico-spi1.elf
             projeto-jogo/build/diagnostico/diagnostico-spi1.hex
             projeto-jogo/build/diagnostico/diagnostico-spi1.bin
+          if-no-files-found: error
+      - name: Disponibilizar variante com audio para bancada
+        uses: actions/upload-artifact@v4
+        with:
+          name: mic2-labirinto-audio
+          path: |
+            projeto-jogo/build/campanha-audio/labirinto-campanha.elf
+            projeto-jogo/build/campanha-audio/labirinto-campanha.hex
+            projeto-jogo/build/campanha-audio/labirinto-campanha.bin
           if-no-files-found: error

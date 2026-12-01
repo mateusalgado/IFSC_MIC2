@@ -9,6 +9,9 @@
 #include "joy_input.h"
 #include "game_renderer.h"
 #include "st7735.h"
+#include "game_audio.h"
+#include "buzzer.h"
+#include "app_perf.h"
 
 #define INPUT_PRIORITY 4U
 #define GAME_PRIORITY 3U
@@ -84,6 +87,7 @@ static void InputTask(void *argument)
     TickType_t last_wake = xTaskGetTickCount();
     for (;;)
     {
+        uint32_t cycle_start = AppPerf_Now();
         AdcSample sample = {0};
         bool available = xQueuePeek(adc_queue, &sample, 0) == pdPASS;
         uint32_t now = HAL_GetTick();
@@ -104,6 +108,7 @@ static void InputTask(void *argument)
             }
         }
         game_input_stack_free = uxTaskGetStackHighWaterMark(NULL);
+        AppPerf_Record(&game_input_max_cycles, cycle_start);
         /* Espera pelo proximo periodo sem ocupar a CPU. */
         vTaskDelayUntil(&last_wake, pdMS_TO_TICKS(GAME_STEP_MS));
     }
@@ -155,11 +160,16 @@ static void GameTask(void *argument)
     (void)argument;
     Game game;
     Game_Init(&game);
+#if APP_AUDIO_ENABLED
+    GameAudio audio;
+    Audio_Init(&audio);
+#endif
     TickType_t last_wake = xTaskGetTickCount();
     uint32_t previous_time = HAL_GetTick();
     uint32_t led_time = previous_time;
     for (;;)
     {
+        uint32_t cycle_start = AppPerf_Now();
         uint32_t now;
         GameInput input = ReadGameInput(&game, &now);
         uint32_t elapsed_ms = now - previous_time;
@@ -168,8 +178,14 @@ static void GameTask(void *argument)
         {
             ++game_late_ticks;
         }
+#if APP_AUDIO_ENABLED
+        Game previous = game;
+#endif
         CheckGameFaults(&game, &input);
         Game_Tick(&game, &input, elapsed_ms);
+#if APP_AUDIO_ENABLED
+        Buzzer_SetTone(Audio_Tick(&audio, &previous, &game, elapsed_ms));
+#endif
         /* A fila copia Game: o display nao acessa esta variavel diretamente. */
         xQueueOverwrite(frame_queue, &game);
         uint32_t led_period_ms = game.state == GAME_FAULT ? 100U : 500U;
@@ -180,6 +196,7 @@ static void GameTask(void *argument)
         }
         game_logic_stack_free = uxTaskGetStackHighWaterMark(NULL);
         game_min_free_heap = xPortGetMinimumEverFreeHeapSize();
+        AppPerf_Record(&game_logic_max_cycles, cycle_start);
         vTaskDelayUntil(&last_wake, pdMS_TO_TICKS(GAME_STEP_MS));
     }
 }
@@ -193,6 +210,7 @@ static void RenderTask(void *argument)
     TickType_t last_wake = xTaskGetTickCount();
     for (;;)
     {
+        uint32_t cycle_start = AppPerf_Now();
         Game frame;
         if (xQueuePeek(frame_queue, &frame, 0) == pdPASS)
         {
@@ -207,6 +225,7 @@ static void RenderTask(void *argument)
             }
         }
         game_render_stack_free = uxTaskGetStackHighWaterMark(NULL);
+        AppPerf_Record(&game_render_max_cycles, cycle_start);
         vTaskDelayUntil(&last_wake, pdMS_TO_TICKS(GAME_RENDER_MS));
     }
 }

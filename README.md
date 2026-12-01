@@ -14,6 +14,10 @@ Materiais, exemplos e projeto da disciplina. O trabalho foi reiniciado em
 - [Gravar e testar TUTORIAL v0.4](projeto-jogo/docs/CAMPANHA.md).
 - [Relatório técnico](projeto-jogo/docs/RELATORIO.md).
 - [Entrega e apresentação](projeto-jogo/docs/ENTREGA.md).
+- [Perguntas para apresentar ao professor](projeto-jogo/docs/APRESENTACAO_E_PERGUNTAS.md).
+- [Preparação da outra bancada](projeto-jogo/COMECE_AQUI_BANCADA.md).
+- [Buzzer passivo e variante AUDIO v0.5](projeto-jogo/docs/AUDIO.md).
+- [Resultados físicos de 01/12/2026](projeto-jogo/docs/BANCADA_2026-12-01.md).
 - [Configuração e regeneração CubeMX](projeto-jogo/docs/REGENERACAO.md).
 - [Plano do jogo e arquitetura RTOS](projeto-jogo/docs/PLANO_LABIRINTO.md).
 - [Interface, ícones e fontes](projeto-jogo/docs/PLANO_VISUAL.md).

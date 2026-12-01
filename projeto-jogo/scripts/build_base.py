@@ -8,15 +8,18 @@ root = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--cc', default='arm-none-eabi-gcc')
 parser.add_argument('--diagnostic', action='store_true')
+parser.add_argument('--audio', action='store_true', help='Enable PA8/TIM1 PWM; requires validated buzzer driver circuit')
 parser.add_argument('--project', type=Path, help='Alternate project copy for regeneration checks')
 parser.add_argument('--output', type=Path, help='Separate output directory for the alternate build')
 args = parser.parse_args()
+if args.audio and args.diagnostic:
+    parser.error('--audio is for the campaign; the diagnostic remains silent.')
 compiler = shutil.which(args.cc)
 if compiler is None:
     parser.error('Compiler not found. Pass --cc with its executable path.')
 base = args.project.resolve() if args.project else root / 'Game_Start2_STM32F411CE'
 kernel = base / 'Middlewares/Third_Party/FreeRTOS/Source'
-output = args.output.resolve() if args.output else root / 'build' / ('diagnostico' if args.diagnostic else 'campanha')
+output = args.output.resolve() if args.output else root / 'build' / ('diagnostico' if args.diagnostic else 'campanha-audio' if args.audio else 'campanha')
 output.mkdir(parents=True, exist_ok=True)
 folders = [base/'Core/Src', base/'Drivers/STM32F4xx_HAL_Driver/Src',
            kernel, kernel/'CMSIS_RTOS_V2']
@@ -31,6 +34,8 @@ target = ['-mcpu=cortex-m4', '-mthumb', '-mfpu=fpv4-sp-d16', '-mfloat-abi=hard']
 options = target + ['-std=gnu11', '-O0', '-g3', '-Wall', '-DDEBUG', '-DUSE_HAL_DRIVER',
                     '-DSTM32F411xE', '-ffunction-sections', '-fdata-sections', '--specs=nano.specs']
 options += [f'-DAPP_DIAGNOSTIC={int(args.diagnostic)}']
+if args.audio:
+    options += ['-DAPP_AUDIO_ENABLED=1']
 options += [f'-I{path}' for path in include]
 objects = []
 for number, source in enumerate(sources):

@@ -27,6 +27,8 @@
 #include "app_diagnostic.h"
 #include "game_config.h"
 #include "app_game.h"
+#include "buzzer.h"
+#include "app_perf.h"
 
 /* USER CODE END Includes */
 
@@ -145,6 +147,8 @@ int main(void)
   MX_SPI1_Init();
   MX_ADC1_Init();
   /* USER CODE BEGIN 2 */
+  AppPerf_Init();
+  Buzzer_Init();
   /* Application resources and ADC start after the scheduler starts. */
   /* USER CODE END 2 */
 
@@ -377,6 +381,7 @@ static void MX_GPIO_Init(void)
 
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(LED_GPIO_Port, LED_Pin, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(AUDIO_PWM_GPIO_Port, AUDIO_PWM_Pin, GPIO_PIN_RESET);
 
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(GPIOB, CS_Pin|RST_Pin|DC_Pin, GPIO_PIN_RESET);
@@ -402,6 +407,13 @@ static void MX_GPIO_Init(void)
   HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
 
   /* USER CODE BEGIN MX_GPIO_Init_2 */
+  /* PA8 e reservado como saida baixa no .ioc. Buzzer_Init seleciona AF1
+   * apenas na variante com audio; TIM1 pertence ao modulo buzzer.c. */
+  GPIO_InitStruct.Pin = AUDIO_PWM_Pin;
+  GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+  HAL_GPIO_Init(AUDIO_PWM_GPIO_Port, &GPIO_InitStruct);
   /* USER CODE END MX_GPIO_Init_2 */
 }
 
@@ -467,6 +479,7 @@ void Error_Handler(void)
   /* USER CODE BEGIN Error_Handler_Debug */
   /* User can add his own implementation to report the HAL error return state */
   __disable_irq();
+  Buzzer_Stop();
   while (1)
   {
   }

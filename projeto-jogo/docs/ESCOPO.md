@@ -1,69 +1,60 @@
 # Escopo — Labirinto de Precisão
 
-Atualizado em 24/11/2026. O usuário escolheu um jogo com diferentes plantas de
-labirinto, conduzindo um ponto pelo caminho sem tocar nas paredes. Também
-confirmou que deseja uma interface bonita e interativa, não inteligência artificial.
+Atualizado em 01/12/2026. Jogo individual para STM32F411 com FreeRTOS,
+display matricial e joystick. O jogador conduz um ponto por nove mapas,
+três por dificuldade, com vidas, tempo, pontuação, pausa, reinício e tutorial.
 
 ## Requisitos da disciplina
 
-- Projeto individual em ARM com RTOS e ideia aprovada pelo professor.
+- ARM com RTOS e ideia aprovada pelo professor.
 - Display matricial, joystick e sons.
-- Tela inicial e final de game over, com reinício através do joystick.
+- Tela inicial e game over, com reinício pelo joystick.
 - Pelo menos três níveis de dificuldade.
 
 A avaliação considera funcionamento, originalidade, criatividade, jogabilidade,
-imagens, montagem, qualidade e domínio do código/hardware e desenvolvimento em
-sala. Fonte: [enunciado](../referencias/Projeto_uC_II_2026_02.pdf).
+imagens, montagem, domínio do código/hardware e desenvolvimento em sala.
+Fonte: [enunciado](../referencias/Projeto_uC_II_2026_02.pdf).
 
-## Proposta de entrega
+## Decisão atual sobre áudio
 
-**Decisão de 24/11/2026:** entregar sem buzzer e sem áudio. Não será necessário
-adquirir componente, montar circuito ou implementar tarefa de som. O requisito
-original de sons permanece registrado acima; a concordância do professor com
-essa exceção ainda não foi informada.
+Em 01/12/2026, o aluno retomou o requisito de sons, substituindo a decisão de
+24/11 de entregar sem áudio. Buzzer passivo de dois terminais, sem modelo,
+com acionamento por BC547. Sequenciador e PWM PA8/TIM1 estão implementados;
+identificação elétrica, montagem e teste sonoro estão pendentes.
 
-Campanha de nove mapas, três por dificuldade, três vidas e pontuação por mapa
-concluído. Paredes mais próximas e percursos mais complexos aumentam a dificuldade;
-o controle mantém resposta previsível. O nome Labirinto de Precisão é provisório.
+O firmware padrão é silencioso, TUTORIAL v0.4 (`APP_AUDIO_ENABLED=0`). A opção
+`--audio` produz AUDIO v0.5 em pasta separada. Permanecem três tarefas:
+o sequenciador usa o ciclo da lógica. Ver [AUDIO.md](AUDIO.md).
 
-As regras exatas, parâmetros iniciais, arquitetura e critérios de teste estão em
-[PLANO_LABIRINTO.md](PLANO_LABIRINTO.md). Telas, inventário de arte e fontes estão
-em [PLANO_VISUAL.md](PLANO_VISUAL.md). Esses documentos descrevem o plano completo; o subconjunto implementado está
-em [CAMPANHA.md](CAMPANHA.md). A aprovação do professor permanece sem registro.
+## Estado verificado
 
-## Estado atual
+- [x] Nove mapas, três dificuldades e regras implementados/testados no computador.
+- [x] Tutorial e tratamento de entrada implementados/testados no computador.
+- [x] Três variantes ARM: campanha silenciosa, áudio e diagnóstico.
+- [x] Identificação SWD: STM32F411xC/E, ID 0x431, 512 KB; backup preservado.
+- [x] Diagnóstico e campanha silenciosa gravados/verificados em 01/12/2026.
+- [x] Calibração concluída; relato do aluno confirma tutorial, partida,
+  pausa/retomada e reinício na revisão atual.
+- [x] Medições de pilha/heap e máximos DWT registradas.
+- [x] Guia de apresentação, pacote de bancada e scripts preparados.
+- [ ] Nove mapas completos da revisão atual registrados na placa.
+- [ ] Ensaio contínuo de 30 minutos: tentativa interrompida aos 495 s,
+  após três erros de leitura e perda de detecção do ST-LINK.
+- [ ] Extremos/orientação do joystick e latência elétrica registrados.
+- [ ] Buzzer montado e efeitos sonoros validados.
+- [ ] Fotos/vídeo, identificação docente e aprovação da ideia registrados.
+- [ ] Regeneração CubeMX da revisão com áudio/DWT retestada, se utilizada.
 
-- [x] Materiais do professor organizados e origem preservada.
-- [x] Pinagem definida: display SDA A7, SCK A5, CS B12, RESET B13, DC B14;
-  joystick VRY A0, VRX A1, SW C15; alimentação dos módulos em 3V3.
-- [x] Diagnóstico compilado e publicado no GitHub.
-- [x] Gravação e funcionamento do diagnóstico relatados pelo aluno.
-- [x] Conceito do jogo escolhido e plano v1 de regras/RTOS/interface elaborado.
-- [ ] Aprovação da ideia pelo professor.
-- [ ] Valores medidos de calibração, identificação do MCU e ensaio prolongado.
-- [x] Primeiro mapa, FSM, três tarefas e comunicação implementados.
-- [x] Vidas, tempo, pontuação, pausa, derrota e reinício implementados/testados no computador para a campanha de nove mapas.
-- [x] Mapas M01 a M09, três por dificuldade, avanço e vitória final implementados/testados no computador.
-- [x] Nove mapas concluídos na placa, sem problemas até o momento, conforme relato do aluno em 03/11/2026.
-- [x] Nove geometrias distintas, percursos e progressão validados no computador.
-- [x] Tutorial interativo, progresso por fase, cores por dificuldade e contornos das paredes implementados.
-- [x] Configuração `.ioc` alinhada; procedimento de regeneração verificado e documentado.
-- [x] Relatório técnico e índice de entrega preparados.
-- [ ] Tutorial v0.4 retestado na placa.
-- [ ] Contraste, seleção dos menus e resposta visual conferidos no display físico.
-- [ ] Concordância do professor com a entrega sem áudio registrada.
-- [ ] Arte final, testes, medições e relatório concluídos.
+O relato de nove mapas concluídos em 03/11 refere-se à versão anterior ao
+tutorial. Não substitui o reteste completo da revisão atual. As leituras válidas
+não detectaram falhas, mas não determinam o estado após a desconexão.
 
-O firmware padrão desta revisão é a campanha de nove mapas; o diagnóstico é
-uma opção de build. Ver [CAMPANHA.md](CAMPANHA.md). O hardware
-segue com tela e joystick, sem buzzer e sem motor. A ideia do elevador permanece em MAQ.
+## Próximos passos físicos
 
-## Próxima entrega concreta
+Seguir [COMECE_AQUI_BANCADA.md](../COMECE_AQUI_BANCADA.md), conferir conexões,
+completar a campanha e repetir o ensaio contínuo em nova pasta. Montar o buzzer
+com alimentação desligada, validar o circuito e então gravar a variante com som.
+Acrescentar evidências reais ao [relatório](RELATORIO.md).
 
-Gravar TUTORIAL v0.4, completar COMO JOGAR e retestar a campanha. Registrar
-versão, duração e observações. Fechar medições RTOS e evidências físicas
-para concluir o [relatório](RELATORIO.md). O [índice de entrega](ENTREGA.md)
-reúne material, demonstração e pendências. A sequência M0–M6 permanece no plano.
-
-Não marcar testes físicos, medições ou aprovação docente como realizados sem
-evidência. O relato funcional do aluno e os resultados medidos têm registros separados.
+[Registro de bancada](BANCADA_2026-12-01.md) · [Entrega](ENTREGA.md) ·
+[Arquitetura implementada](../projeto.md) · [Plano histórico](PLANO_LABIRINTO.md).

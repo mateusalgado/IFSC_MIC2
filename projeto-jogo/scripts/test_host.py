@@ -18,6 +18,7 @@ flags += ['-I'+str(root/'tests/stubs'), '-I'+str(base/'Inc')]
 common = [base/'Src'/name for name in ['maze_game.c','maze_map.c','maze_mapdata.c','joy_input.c']]
 for name, sources in [
     ('test_game', common+[root/'tests/test_game.c']),
+    ('test_audio', [base/'Src/game_audio.c',root/'tests/test_audio.c']),
     ('test_renderer', common+[root/'tests/test_renderer.c',base/'Src/game_renderer.c',base/'Src/fonts.c'])
 ]:
     executable = output/name
@@ -35,8 +36,9 @@ subprocess.run([str(driver)],check=True)
 # This does not simulate the FreeRTOS scheduler or replace a board test.
 rtos_flags = [flag for flag in flags if flag != '-I'+str(root/'tests/stubs')]
 rtos_flags.insert(0, '-I'+str(root/'tests/rtos_stubs'))
+rtos_flags.append('-DAPP_AUDIO_ENABLED=1')
 app = output/'test_app'
-subprocess.run([args.cc,*rtos_flags,*map(str,common),str(base/'Src/app_game.c'),
+subprocess.run([args.cc,*rtos_flags,*map(str,common),str(base/'Src/app_game.c'),str(base/'Src/game_audio.c'),
                 str(root/'tests/test_app.c'),'-o',str(app)],check=True)
 for scenario in ['flow','no-adc','stale-input','display-error','click-overflow',
                  'queue-allocation','task-allocation']:

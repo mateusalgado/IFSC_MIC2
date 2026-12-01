@@ -7,6 +7,8 @@
 #include "app_game.h"
 #include "maze_game.h"
 #include "game_renderer.h"
+#include "buzzer.h"
+#include "app_perf.h"
 #include <assert.h>
 #include <setjmp.h>
 #include <stdio.h>
@@ -27,6 +29,20 @@ static int failed_queue = -1, failed_task = -1;
 static bool display_error, overflow_clicks, fatal_error;
 static jmp_buf stop;
 static Game displayed;
+static uint16_t audio_hz;
+static unsigned audio_calls;
+volatile uint32_t game_input_max_cycles, game_logic_max_cycles, game_render_max_cycles;
+uint32_t AppPerf_Now(void) { return now; }
+void AppPerf_Record(volatile uint32_t *maximum, uint32_t start)
+{
+    if (now - start > *maximum) *maximum = now - start;
+}
+void Buzzer_SetTone(uint16_t hz)
+{
+    assert(running_task == 1);
+    audio_hz = hz;
+    ++audio_calls;
+}
 
 QueueHandle_t xQueueCreate(unsigned length, unsigned item_size)
 {
@@ -284,6 +300,8 @@ int main(int argc, char **argv)
             }
         }
     }
+    assert(audio_calls > 0);
+    if (LastFrame().state == GAME_FAULT) assert(audio_hz == 0);
     printf("RTOS task/queue scenario passed: %s\n", argv[1]);
     return 0;
 }

@@ -1,5 +1,14 @@
 # Configuração CubeMX e regeneração
 
+> **01/12/2026 — áudio opcional:** PA8 está reservado no `.ioc` como saída baixa
+> (`AUDIO_PWM`); `buzzer.c` configura TIM1/AF1 quando habilitado. Não adicionar
+> outra inicialização de TIM1 no CubeMX. Preservar `Buzzer_Init`, `Buzzer_Stop`
+> e os módulos próprios ao regenerar. Compilar também `build_base.py --audio`.
+> A regeneração pela interface ainda não foi repetida para esta alteração.
+
+> A bancada de 01/12/2026 acrescentou `AppPerf_Init` e a medição DWT no handler
+> DMA2 Stream0, dentro de blocos USER CODE. Preservar esses trechos e `app_perf.c`.
+
 Atualizado em 03/11/2026 para **TUTORIAL v0.4**. O `.ioc` agora descreve a
 configuração utilizada pelo firmware: HSI/PLL de 96 MHz, ADC1 com ranks Y/X,
 SPI1 a 12 MHz, DMA e parâmetros de diagnóstico do FreeRTOS. PH0/PH1 deixaram

@@ -1,9 +1,15 @@
 # Ensaio final — TUTORIAL v0.4 sem buzzer
 
-Preparado em 24/11/2026. Nenhum resultado físico abaixo foi preenchido.
-Na consulta desta data, no computador de preparação, o STM32CubeProgrammer
-v2.23.0 não detectou ST-LINK. Nesse computador, as ferramentas de gravação,
-GDB e servidor ST-LINK estão instaladas. O aluno fará o teste em outro computador.
+> **01/12/2026:** roteiro histórico da variante silenciosa. Para incluir o buzzer,
+> seguir primeiro [AUDIO.md](AUDIO.md), validar o circuito e usar o binário separado
+> `build/campanha-audio/labirinto-campanha.hex` (**AUDIO v0.5**). Depois repetir
+> os testes de jogo e medições abaixo, acrescentando os efeitos sonoros.
+
+Roteiro preparado em 24/11/2026, atualizado em 01/12/2026. A campanha silenciosa
+foi gravada/verificada; o aluno confirmou tutorial, partida, pausa/retomada e
+reinício. A tentativa de 30 minutos terminou incompleta aos 495 s, após perda
+de detecção do ST-LINK. Resultados estão em [BANCADA_2026-12-01.md](BANCADA_2026-12-01.md);
+as listas abaixo são roteiro para os casos restantes e novos ensaios.
 
 ## Teste em outro computador
 
@@ -101,7 +107,12 @@ Firmware preparado: `../build/campanha/labirinto-campanha.hex`.
 Calibração bruta pode ser registrada com o diagnóstico opcional. Se ele for
 gravado, restaurar a campanha e reiniciar antes do ensaio final.
 
-## Registro a preencher com valores reais
+## Registro para o próximo ensaio
+
+Os resultados já obtidos estão em [BANCADA_2026-12-01.md](BANCADA_2026-12-01.md):
+gravação verificada, calibração concluída, relato funcional e métricas.
+A lista abaixo é um formulário em branco para uma nova sessão, não uma
+declaração de que essas informações nunca foram coletadas.
 
 - Data, aluno, MCU, ST-LINK, alimentação: pendentes.
 - Commit, alterações locais, arquivo e SHA-256 gravado: pendentes.
@@ -113,10 +124,10 @@ gravado, restaurar a campanha e reiniciar antes do ensaio final.
 - `game_render_stack_free`: pendente, em palavras de 32 bits.
 - `game_min_free_heap`: pendente, em bytes.
 - `game_late_ticks`: pendente; registrar se houve pausas do debugger.
-- Duração das tarefas/ISR e latência: pendentes; as variáveis acima não medem
-  esses tempos. Definir instrumentação separada antes de apresentar números.
+- Duração dos trechos das tarefas/ISR: coletar os contadores de `app_perf.c`.
+  Latência elétrica: medir separadamente; os máximos DWT incluem preempções.
 - Fotos/vídeo: pendentes.
-- Nome do professor, aprovação da ideia e posição sobre entrega sem som: pendentes.
+- Nome do professor e aprovação da ideia: pendentes. Registrar teste sonoro após montar.
 
 Após o ensaio, preencher [ENTREGA.md](ENTREGA.md) e [RELATORIO.md](RELATORIO.md).
 Não substituir medições por períodos configurados nem por resultados dos testes de host.

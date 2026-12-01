@@ -13,12 +13,18 @@
 1. **Testes de host:** regras, entrada, geometria, renderização e SPI simulados.
 2. **Compilação ARM:** jogo e diagnóstico, incluindo cópia regenerada pelo CubeMX.
 3. **Ensaio físico:** execução pelo aluno na placa e registro de comportamento.
-4. **Medições:** calibração, latência, pilhas, heap e duração, ainda a registrar.
+4. **Medições:** pilhas, heap e máximos DWT registrados em 01/12/2026;
+   latência elétrica, extremos do joystick e ensaio completo ainda pendentes.
 
 Testes simulados não medem os tempos reais do escalonador nem verificam as
 ligações elétricas. Uma partida concluída não substitui todos os casos de bancada.
 
 ## Resultados automatizados
+
+**01/12/2026:** contrato de configuração, mapas, 8348 verificações da lógica,
+sequenciador de áudio, renderizador, driver e sete cenários de integração
+aprovados com sanitizadores. Três variantes ARM disponíveis: silenciosa, áudio
+e diagnóstico. O script de bancada também possui testes com programador simulado.
 
 **Revisão de 24/11/2026:** a refatoração didática passou novamente nas 8348
 verificações, nos testes de desenho/driver e em sete cenários novos de tarefas
@@ -86,15 +92,17 @@ de RAM durante uma partida.
 tutorial, sem problemas até o momento. O commit gravado e a duração não foram
 informados. Também há confirmação anterior de funcionamento do diagnóstico.
 
-**Ainda pendente nesta revisão:**
+**01/12/2026:** diagnóstico e campanha silenciosa gravados com verificação.
+Calibração concluída; aluno confirmou tutorial, partida, pausa/retomada e reinício.
+O ensaio planejado de 30 minutos terminou incompleto aos 495 segundos porque
+o ST-LINK deixou de ser detectado. Nenhum reset, travamento de tick ou falha
+do jogo foi detectado nas leituras válidas; a perda de conexão não demonstra
+a causa nem o estado posterior da placa. [Registro e métricas](docs/BANCADA_2026-12-01.md).
 
-- Completar/sair/reentrar no tutorial TUTORIAL v0.4 na placa.
-- Retestar a campanha após gravar esta versão e a cópia regenerada, se utilizada.
-- Registrar duração, centro/extremos do joystick, identificação da placa e alimentação.
-- Medir `game_input_stack_free`, `game_logic_stack_free`,
-  `game_render_stack_free`, `game_min_free_heap` e `game_late_ticks`.
-- Registrar fotos/vídeo da montagem final e ensaio contínuo.
-- Registrar a concordância docente com a entrega sem áudio, decidida pelo aluno em 24/11/2026.
+**Ainda pendente:** nove mapas completos desta revisão, ensaio de 30 minutos,
+extremos/orientação do joystick, latência elétrica, fotos/vídeo, aprovação da
+ideia, montagem e teste sonoro. A regeneração CubeMX após incluir áudio/DWT
+também precisa ser retestada se esse procedimento for utilizado.
 
 ## Relação com os conteúdos da disciplina
 
@@ -108,8 +116,8 @@ informados. Também há confirmação anterior de funcionamento do diagnóstico.
 
 O [relatório consolidado](docs/RELATORIO.md) reúne fundamentação e evidências.
 O [roteiro de entrega](docs/ENTREGA.md) concentra pendências, demonstração e
-campos para as medições reais. Áudio foi retirado do escopo pelo aluno;
-a aprovação docente dessa exceção e da ideia ainda precisa ser registrada.
+campos para as medições reais. Áudio voltou ao escopo em 01/12/2026;
+a montagem e validação sonora, assim como a aprovação da ideia, seguem pendentes.
 O [ensaio final](docs/ENSAIO_FINAL.md) organiza a participação do aluno e as leituras na placa.
 
 ---

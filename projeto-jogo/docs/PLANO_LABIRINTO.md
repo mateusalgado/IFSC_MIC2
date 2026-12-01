@@ -1,11 +1,10 @@
 # Labirinto de Precisão — plano de implementação
 
-> **Atualização de escopo, 24/11/2026:** o aluno decidiu entregar sem buzzer e
-> sem áudio. As propostas de tarefa, fila, timer e efeitos sonoros abaixo são
-> histórico do plano inicial e não devem ser implementadas nesta entrega.
-> O escopo vigente está em [ESCOPO.md](ESCOPO.md); a arquitetura implementada,
-> com três tarefas, está em [RELATORIO.md](RELATORIO.md). Falta registrar a
-> concordância do professor com a exceção ao requisito de sons.
+> **Atualização de 01/12/2026:** áudio voltou ao escopo. A implementação atual
+> mantém três tarefas: o sequenciador roda na tarefa de jogo e aciona PA8/TIM1.
+> Propostas antigas de quarta tarefa/fila de áudio abaixo são históricas.
+> Montagem e validação sonora estão pendentes. Ver [AUDIO.md](AUDIO.md),
+> [ESCOPO.md](ESCOPO.md) e [registro de bancada](BANCADA_2026-12-01.md).
 
 Proposta v1, 27/10/2026. Nome provisório. A ideia escolhida pelo aluno é conduzir
 um ponto por diferentes plantas de labirintos sem encostar nas paredes. Os

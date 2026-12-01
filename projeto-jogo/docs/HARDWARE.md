@@ -8,12 +8,13 @@ em execução. A pinagem descrita abaixo é a referência para a montagem.
 
 ## Confirmado pelo usuário
 
-Em 24/11/2026: jogo com **tela e joystick, sem buzzer e sem motor**.
-Essa decisão substitui a intenção inicial de incluir sons.
+Em 01/12/2026: jogo com **tela, joystick e buzzer passivo**, sem motor.
+Essa decisão substitui o escopo sem áudio de 24/11/2026.
 
 - Display: a foto posterior confirma a inscrição **“1.8 TFT SPI 128*160 V1.1”**.
 - Joystick: módulo com terminais **SW, VRY, VRX, +5V e GND**, confirmados na foto.
-- Buzzer: excluído do escopo pelo aluno; não é necessário adquirir ou conectar.
+- Buzzer: passivo de dois terminais, sem modelo. BC547 e protoboard disponíveis;
+  tensão, corrente, tecnologia e circuito final ainda precisam ser conferidos.
 - Placa STM32 física: modelo ainda não informado; o projeto do professor seleciona F411CEU6.
 
 A foto confirma o layout vermelho com leitor microSD e conector VCC, GND, CS,
@@ -70,12 +71,12 @@ As entradas ADC devem respeitar a faixa analógica do MCU; não presumir que a
 tolerância de determinados GPIOs a 5 V se aplique ao ADC. Referência:
 [datasheet STM32F411](https://www.st.com/resource/en/datasheet/stm32f411ce.pdf).
 
-## Entrega sem áudio
+## Buzzer passivo
 
-O aluno retirou buzzer e áudio do escopo em 24/11/2026. Não há circuito,
-timer ou tarefa de som a implementar para esta entrega. **PA8/A8 fica sem ligação**.
-O firmware existente já funciona sem áudio e não precisa ser modificado para isso.
-A concordância do professor com a exceção ao enunciado permanece sem registro.
+O áudio foi retomado em 01/12/2026. **PA8/A8 controla o circuito do BC547**;
+não alimentar o buzzer desconhecido diretamente pelo GPIO. O firmware com som
+é uma variante opcional, desabilitada por padrão até validar a montagem.
+Ver [circuito proposto, componentes e testes](AUDIO.md).
 
 ## Preparação da bancada
 
@@ -89,7 +90,7 @@ dos fios dos módulos não aparecem.
 Faltam identificação legível do MCU e medições de calibração/estabilidade.
 O teste funcional do diagnóstico foi relatado como
 bem-sucedido pelo aluno em 27/10/2026.
-PA8/A8 permanece sem ligação. O firmware padrão
+PA8/A8 permanece sem ligação até conferir o circuito do buzzer. O firmware padrão
 é o [jogo de nove mapas](CAMPANHA.md); o diagnóstico de
 [TESTE_BANCADA.md](TESTE_BANCADA.md) continua opcional. A pinagem SPI1, ADC e botão
 do professor foi mantida.

@@ -65,6 +65,8 @@ void Error_Handler(void);
 #define RST_GPIO_Port GPIOB
 #define DC_Pin GPIO_PIN_14
 #define DC_GPIO_Port GPIOB
+#define AUDIO_PWM_Pin GPIO_PIN_8
+#define AUDIO_PWM_GPIO_Port GPIOA
 
 /* USER CODE BEGIN Private defines */
 

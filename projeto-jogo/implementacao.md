@@ -35,6 +35,9 @@ projeto-jogo/
       maze_map.c              consultas e colisao
       maze_mapdata.c          mascaras geradas
       game_renderer.c         telas e atualizacao parcial
+      game_audio.c            sequenciador de notas sem espera bloqueante
+      buzzer.c                PWM opcional PA8/TIM1_CH1
+      app_perf.c              contadores DWT de desempenho
       st7735.c / fonts.c      driver e fontes
     Legacy/                   exemplos do professor, fora do build
     Game_Start2_STM32F411CE.ioc
@@ -120,11 +123,14 @@ Não é necessário regenerar para compilar. Alternativa com Python e GNU Arm Em
 python3 scripts/check_config.py
 python3 scripts/build_base.py
 python3 scripts/build_base.py --diagnostic
+python3 scripts/build_base.py --audio
 ```
 
 No Windows, usar `python` e fornecer `--cc` com o caminho do compilador, se necessário.
 O build normal gera `build/campanha/labirinto-campanha.elf/.hex/.bin`;
-o diagnóstico gera `build/diagnostico/diagnostico-spi1.*`.
+o diagnóstico gera `build/diagnostico/diagnostico-spi1.*`; a variante com áudio
+gera `build/campanha-audio/labirinto-campanha.*`. O áudio só deve ser gravado
+após conferir o [circuito de acionamento](docs/AUDIO.md).
 
 No CubeProgrammer, gravar o HEX com verificação; para BIN, usar **0x08000000**.
 Os scripts não gravam automaticamente. Os artefatos do CI são

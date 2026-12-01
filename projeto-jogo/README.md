@@ -10,7 +10,7 @@
 > Instituição: Instituto Federal de Santa Catarina<br>
 > Professor: identificação a confirmar para a entrega.
 >
-> Firmware: **TUTORIAL v0.4** · Documentação atualizada em **03/11/2026**.
+> Firmware: **TUTORIAL v0.4** · Documentação atualizada em **01/12/2026**.
 
 ---
 
@@ -52,6 +52,9 @@ adaptada ao sistema embarcado em C e à arquitetura FreeRTOS.
 
 ### Acesso rápido
 
+- [Perguntas e roteiro para apresentar ao professor](docs/APRESENTACAO_E_PERGUNTAS.md).
+- [Pacote e instruções para a outra bancada](COMECE_AQUI_BANCADA.md).
+
 - [Comparação com o professor e guia didático de C/RTOS](docs/COMPARACAO_PROFESSOR.md).
 - [Inventário de arquivos, funções e tipos](docs/comparacao/INVENTARIO.md).
 - [Compilar e testar em outro computador](docs/ENSAIO_FINAL.md#teste-em-outro-computador).
@@ -66,24 +69,39 @@ adaptada ao sistema embarcado em C e à arquitetura FreeRTOS.
 
 ### Situação da entrega
 
+**Bancada em 01/12/2026:** backup realizado, campanha silenciosa gravada e
+verificada, instrumentação de tempos adicionada e leituras reais
+de pilha/heap coletadas. Após diagnóstico e restauração do jogo, a calibração
+concluiu. O aluno confirmou tutorial, partida, pausa/retomada e reinício;
+isso não presume conclusão dos nove mapas. O ensaio de 30 minutos foi
+interrompido aos 495 segundos após três erros de leitura, com ST-LINK não
+detectado; portanto, não foi concluído.
+Ver [plano de fechamento](docs/PLANO_FECHAMENTO.md) e
+[registro de bancada](docs/BANCADA_2026-12-01.md). Montagem do buzzer adiada pelo aluno.
+
+**Áudio retomado em 01/12/2026:** preparado suporte opcional a buzzer passivo
+por PWM no A8, com BC547 previsto para o acionamento. O componente informado
+tem dois terminais e não possui modelo. Circuito e teste sonoro continuam
+pendentes; o firmware padrão permanece silencioso. A variante com áudio usa
+`--audio` e mostra **AUDIO v0.5**. Ver [preparação do buzzer](docs/AUDIO.md).
+Essa decisão substitui o escopo sem áudio citado nos registros de novembro abaixo.
+
 **Refatoração didática em 24/11/2026:** módulos de entrada, regras, tarefas,
 desenho e diagnóstico estão separados; exemplos antigos ficam em `Legacy`.
 Veja a [análise comparativa](docs/COMPARACAO_PROFESSOR.md) e a
-[validação desta revisão](docs/VALIDACAO_REFATORACAO.md). O teste físico desta
-revisão ainda está pendente.
+[validação desta revisão](docs/VALIDACAO_REFATORACAO.md). O relato funcional
+e as medições posteriores estão no registro de bancada de 01/12/2026.
 
 **Pasta reorganizada em 24/11/2026:** o jogo agora fica diretamente em
 `MIC2/projeto-jogo`, separado dos laboratórios. Execute os scripts a partir
 desta pasta e importe `Game_Start2_STM32F411CE` no CubeIDE. A reorganização
 preserva o firmware TUTORIAL v0.4; não representa um novo teste na placa.
 
-O aluno confirmou a conclusão dos nove mapas da versão anterior ao tutorial,
-sem problemas até o momento. O tutorial v0.4 passou nos testes do computador e
-aguarda teste físico. Em 24/11/2026, o aluno decidiu entregar sem buzzer e sem
-áudio. Falta registrar a concordância do professor com essa exceção ao enunciado,
-a identificação docente e os registros de bancada, conforme o
-[roteiro de entrega](docs/ENTREGA.md). A sessão prática está preparada em
-[ensaio final](docs/ENSAIO_FINAL.md).
+O relato de conclusão dos nove mapas em novembro refere-se à versão anterior
+ao tutorial. Em dezembro, tutorial, partida, pausa/retomada e reinício foram
+confirmados pelo aluno. Permanecem a campanha completa da revisão atual,
+o ensaio contínuo, o buzzer e as evidências acadêmicas/fotográficas descritas
+no [roteiro de entrega](docs/ENTREGA.md).
 
 ---
 

@@ -1,0 +1,10 @@
+{
+  "completed": false,
+  "samples": 31,
+  "read_errors": 3,
+  "reset_detected": false,
+  "fault_detected": false,
+  "stalled_tick": false,
+  "elapsed_s": 495.031,
+  "ended_utc": "2026-12-01T10:45:50.198253+00:00"
+}

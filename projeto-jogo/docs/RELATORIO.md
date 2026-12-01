@@ -6,7 +6,7 @@
 [2. Projeto](../projeto.md) · [3. Implementação](../implementacao.md) ·
 [4. Testes](../testes.md)
 
-**Firmware: TUTORIAL v0.4 — 03/11/2026. Revisão documental: 24/11/2026.**
+**Firmware: TUTORIAL v0.4 — 03/11/2026. Revisão documental: 01/12/2026; variante opcional AUDIO v0.5.**
 
 Disciplina: Microcontroladores II — IFSC. Aluno: Mateus Salgado Barboza Costa.
 Professor: identificação a confirmar para a entrega. Este relatório descreve o que está
@@ -28,7 +28,8 @@ FreeRTOS para separar aquisição de entrada, regras e atualização gráfica.
 A comunicação usa filas e snapshots; uma única tarefa acessa o display.
 A aplicação inclui vidas, tempo, pontuação acumulada, pausa, reinício, vitória
 final e um tutorial interativo em uma arena de treinamento sem penalidades.
-Por decisão do aluno em 24/11/2026, a entrega não inclui buzzer nem áudio.
+Em 01/12/2026, áudio voltou ao escopo: sequenciador e PWM opcionais estão
+implementados; montagem do buzzer com BC547 e validação sonora estão pendentes.
 
 ## 1. Objetivo e requisitos
 
@@ -40,8 +41,8 @@ não integra este firmware.
 
 Requisitos implementados em software: alvo ARM, RTOS, display, joystick,
 título, derrota, reinício pelo botão e três níveis de dificuldade.
-A aprovação da ideia e a concordância do professor com a entrega sem sons ainda
-precisam ser registradas. Os nove mapas e o tutorial não substituem a validação física.
+A aprovação da ideia ainda precisa ser registrada. O requisito de sons exige
+a montagem e o teste físico, além do suporte de software já implementado. Os nove mapas e o tutorial não substituem a validação física.
 
 ## 2. Hardware e alimentação
 
@@ -59,7 +60,8 @@ Ligações mantidas:
 - Joystick: VRY em PA0, VRX em PA1, SW em PC15 com pull-up; alimentação em
   3V3 e GND comum, inclusive no terminal do módulo rotulado +5V.
 - Depuração: SWD nos pinos PA13/PA14; não confundir com SCK do display.
-- PA8 sem ligação; buzzer excluído do escopo e microSD sem utilização.
+- PA8 reservado para PWM TIM1_CH1 e acionamento do buzzer por BC547;
+  componente desconectado na bancada atual. MicroSD sem utilização.
 
 O esquema detalhado e cuidados de montagem estão em [HARDWARE.md](HARDWARE.md).
 Há uma [fotografia dos componentes fornecida pelo aluno](assets/componentes-aluno.png),
@@ -228,33 +230,42 @@ nove mapas e problemas de controle, tela, pausa ou transição, o aluno confirmo
 anterior ao tutorial como concluída na placa, sem problemas relatados.
 O commit exato e a duração da sessão não foram informados. Esse relato
 funcional não constitui medição individual de latência, pilha ou estabilidade.
-O tutorial v0.4 e a cópia regenerada ainda precisam de reteste físico.
+Em 01/12/2026, o aluno confirmou tutorial, partida, pausa/retomada e reinício
+na revisão instrumentada. A cópia regenerada ainda precisa de reteste físico.
 
-## 9. Medições a preencher na bancada
+## 9. Medições e registro de bancada
 
-- Versão/commit gravado, identificação da placa e alimentação: pendente.
-- Orientação e centro/extremos do joystick: pendente de valores registrados.
-- Tempo e erros por mapa; observações de dificuldade: pendente.
-- Latência entre joystick e imagem e duração das tarefas/ISR: pendente.
-- Margens de pilha: observar `game_input_stack_free`, `game_logic_stack_free`
-  e `game_render_stack_free`, em palavras de 32 bits.
-- Heap mínimo: `game_min_free_heap`, em bytes; atrasos: `game_late_ticks`.
-- Sessão contínua de 30 minutos, fotos e vídeo: pendente de evidências.
-- Resultado do tutorial na placa: pendente. Áudio: fora do escopo por decisão do aluno.
+Em 01/12/2026, STM32F411xC/E ID 0x431 e 512 KB foram identificados pelo
+programador. A campanha silenciosa foi gravada com verificação. A indicação de
+tensão do ST-LINK foi 3,25 V; não substitui medição independente da alimentação.
+O hash do firmware e as coletas estão em [BANCADA_2026-12-01.md](BANCADA_2026-12-01.md).
 
-Os tamanhos estáticos de compilação constam em [CAMPANHA.md](CAMPANHA.md).
-BSS inclui heap reservado e não equivale a memória máxima usada em execução.
+Após a dificuldade inicial de calibração, o diagnóstico respondeu e o jogo
+calibrou. O aluno confirmou tutorial, partida, pausa/retomada e reinício.
+A coleta longa foi interrompida aos 495 segundos após três erros de leitura:
+ST-LINK não detectado. O ensaio de 30 minutos não foi concluído.
+
+- Heap mínimo observado: 6872 bytes.
+- Menores margens de pilha observadas: entrada 192, lógica 422 e desenho
+  349 palavras de 32 bits (768, 1688 e 1396 bytes, respectivamente).
+- Máximos DWT observados: entrada 16471 ciclos, lógica 43897, desenho
+  11598205 e handler ADC/DMA 1553, a 96 MHz.
+- Medidas DWT incluem preempções e não são WCET garantido nem latência elétrica.
+- Nas leituras válidas da coleta longa, falhas de jogo/SPI e atrasos permaneceram
+  em zero. Isso não prova o estado da placa depois da perda de comunicação.
+
+Permanecem: extremos/orientação dos eixos, latência joystick/imagem, nove mapas
+desta revisão, ensaio completo de 30 minutos, fotos/vídeo e validação com áudio.
+BSS inclui heap reservado e não equivale ao pico de RAM usada durante uma partida.
 
 ## 10. Limitações e conclusão parcial
 
-O software implementa a campanha de nove mapas e um treino interativo,
-com arquitetura concorrente, regras testáveis e compilação reproduzível.
-Ainda faltam medições e registro sistemático de bancada, identificação
-física completa e aprovação docente, incluindo a exceção ao requisito de sons.
-Os testes de computador não simulam os
-tempos reais do escalonador ou a integridade elétrica da montagem.
-A conclusão final deve ser atualizada após essas atividades, sem substituir
-resultados medidos por metas ou estimativas.
+O software implementa nove mapas, tutorial, três tarefas e áudio opcional,
+com testes no computador e gravação silenciosa verificada. O aluno confirmou
+o conjunto funcional descrito acima. Sons, campanha completa desta revisão,
+ensaio prolongado, aprovação docente e evidências finais permanecem pendentes.
+Os testes simulados não verificam integridade elétrica nem todos os tempos do
+escalonador. Nenhuma validação sonora é presumida pela compilação da variante.
 
 ## 11. Reprodução e referências
 
