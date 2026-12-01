@@ -2,6 +2,12 @@
 
 # Entrega — Labirinto de Precisão
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Índice](INDEX.md) · [Escopo →](ESCOPO.md)
+<!-- docnav:end -->
+
 Atualizado em 01/12/2026. CubeIDE configurado para **AUDIO v0.5**, ainda sem
 validação sonora. O pacote mantém **TUTORIAL v0.4** silencioso separado; o script
 seleciona áudio somente com `--audio`. Ambas as campanhas possuem instrumentação.
@@ -70,3 +76,9 @@ Usar uma nova pasta de coleta; preservar a tentativa interrompida. Registrar
 data, responsável, commit/hash, montagem, duração, casos executados, métricas,
 problemas e fotos/vídeo. Atualizar [bancada](BANCADA_2026-12-01.md) e
 [relatório](RELATORIO.md), separando relato funcional, medidas e simulação.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Índice](INDEX.md) · [Escopo →](ESCOPO.md)
+<!-- docnav:end -->

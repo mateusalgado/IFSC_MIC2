@@ -1,5 +1,11 @@
 # Levar o Labirinto de Precisão para outra bancada
 
+<!-- docnav:start -->
+[Início](README.md) · [Código](docs/GUIA_ARQUIVOS.md) · [Montagem](docs/HARDWARE.md) · [Apresentação](docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](docs/MIDIA_LINKEDIN.md)
+
+[← Campanha](docs/CAMPANHA.md) · [Índice](docs/INDEX.md) · [Ensaio →](docs/ENSAIO_FINAL.md)
+<!-- docnav:end -->
+
 Este pacote contém os arquivos atuais do projeto, identificados pelo commit e pelo estado Git registrados no pacote, os três firmwares compilados, testes, documentação,
 registros reais da bancada de 01/12/2026. O ZIP gerado neste PC inclui também
 o backup da placa; pacotes do GitHub Actions não possuem esse backup local.
@@ -127,3 +133,9 @@ fazem parte desse arquivo e não devem ser modificados.
 `MANIFESTO_PACOTE.json` contém hashes dos arquivos empacotados; `STATUS_GIT.txt`
 registra o estado local da origem. O ZIP não é uma publicação nem um commit.
 Guardar uma cópia fora do computador antes de levar a montagem.
+
+<!-- docnav:start -->
+[Início](README.md) · [Código](docs/GUIA_ARQUIVOS.md) · [Montagem](docs/HARDWARE.md) · [Apresentação](docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](docs/MIDIA_LINKEDIN.md)
+
+[← Campanha](docs/CAMPANHA.md) · [Índice](docs/INDEX.md) · [Ensaio →](docs/ENSAIO_FINAL.md)
+<!-- docnav:end -->

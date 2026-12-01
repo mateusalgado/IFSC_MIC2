@@ -1,7 +1,13 @@
 # Primeiro mapa jogável — M01 v0.1
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Base do professor](BASE_PROFESSOR.md) · [Índice](INDEX.md) · [Diagnóstico →](TESTE_BANCADA.md)
+<!-- docnav:end -->
+
 > **Registro histórico de M01 v0.1 (commit `5b7685a`).** A versão padrão atual
-> é a campanha **TUTORIAL v0.4**. Para compilar, gravar e testar agora, consulte
+> no CubeIDE é **AUDIO v0.5**, com campanha silenciosa separada. Para compilar e testar, consulte
 > [CAMPANHA.md](CAMPANHA.md); nomes de binários e resultados abaixo são da versão anterior.
 
 Implementado em 27/10/2026. Esta é a versão para testar **um mapa fácil** na
@@ -189,3 +195,9 @@ No depurador, `game_input_stack_free`, `game_logic_stack_free` e
 indica bytes e `game_late_ticks` conta ciclos com atraso. Medir antes de reduzir
 pilhas ou aumentar carga. A próxima etapa será ajustar jogabilidade e acrescentar
 os mapas médio/difícil e áudio, conforme [PLANO_LABIRINTO.md](PLANO_LABIRINTO.md).
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Base do professor](BASE_PROFESSOR.md) · [Índice](INDEX.md) · [Diagnóstico →](TESTE_BANCADA.md)
+<!-- docnav:end -->

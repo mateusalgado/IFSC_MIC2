@@ -2,6 +2,12 @@
 
 # 2. Projeto do sistema
 
+<!-- docnav:start -->
+[Início](README.md) · [Código](docs/GUIA_ARQUIVOS.md) · [Montagem](docs/HARDWARE.md) · [Apresentação](docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](docs/MIDIA_LINKEDIN.md)
+
+[← Análise](analise.md) · [Índice](docs/INDEX.md) · [Implementação →](implementacao.md)
+<!-- docnav:end -->
+
 > Arquitetura, hardware, responsabilidades dos módulos e comunicação FreeRTOS.
 >
 > Página **2 de 4** · [Sumário](README.md)
@@ -129,3 +135,9 @@ Configuração reproduzível: [regeneração](docs/REGENERACAO.md).
 [Retroceder](analise.md) | [Sumário](README.md) | **2 / 4** | [Avançar](implementacao.md)
 
 </div>
+
+<!-- docnav:start -->
+[Início](README.md) · [Código](docs/GUIA_ARQUIVOS.md) · [Montagem](docs/HARDWARE.md) · [Apresentação](docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](docs/MIDIA_LINKEDIN.md)
+
+[← Análise](analise.md) · [Índice](docs/INDEX.md) · [Implementação →](implementacao.md)
+<!-- docnav:end -->

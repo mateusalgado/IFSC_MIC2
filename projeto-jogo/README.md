@@ -2,6 +2,12 @@
 
 # Labirinto de Precisão
 
+<!-- docnav:start -->
+[Início](README.md) · [Código](docs/GUIA_ARQUIVOS.md) · [Montagem](docs/HARDWARE.md) · [Apresentação](docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](docs/MIDIA_LINKEDIN.md)
+
+[Índice](docs/INDEX.md) · [Índice →](docs/INDEX.md)
+<!-- docnav:end -->
+
 ## Jogo de labirinto em C para STM32F411 com FreeRTOS
 
 > Repositório destinado ao desenvolvimento do projeto da disciplina de Microcontroladores II.
@@ -15,6 +21,10 @@
 ---
 
 ### Descrição
+
+**[DOCUMENTAÇÃO COMPLETA — MENU E GUIAS](docs/INDEX.md)** ·
+[O que cada arquivo faz](docs/GUIA_ARQUIVOS.md) ·
+[Vídeo com áudio para LinkedIn](docs/MIDIA_LINKEDIN.md)
 
 O jogador conduz um ponto por nove labirintos sem tocar nas paredes, com três
 dificuldades, três vidas compartilhadas, tempo, pontuação acumulada, pausa e
@@ -30,9 +40,9 @@ colisão, desvio e pausa, sem penalizar a campanha.
 - Ferramentas: STM32CubeIDE/CubeMX, GNU Arm Embedded e testes de host com sanitizadores.
 
 <p align="center">
-  <img src="docs/assets/interface-renderizada.png" alt="Telas do Labirinto de Precisão produzidas pelo renderizador C com display simulado" width="90%">
+  <a href="docs/MIDIA_LINKEDIN.md"><img src="docs/assets/media/previa-perspectiva.gif" alt="Simulação do jogo em perspectiva; clique para acessar o vídeo com áudio" width="360"></a>
   <br>
-  <em>Prévia da interface produzida no computador; não é fotografia da placa.</em>
+  <em>Prévia silenciosa. O MP4 contém áudio sintetizado pelo sequenciador. Não é filmagem da placa.</em>
 </p>
 
 ---
@@ -44,7 +54,7 @@ colisão, desvio e pausa, sem penalizar a campanha.
 [**3. IMPLEMENTAÇÃO (C / FREERTOS)**](implementacao.md)<br>
 [**4. TESTES**](testes.md)<br>
 
-As quatro páginas possuem navegação **Retroceder · Sumário · Avançar**.
+Os guias possuem menu e navegação **Anterior · Índice · Próxima** no próprio GitHub.
 A estrutura segue o [projeto de PROGOO](https://github.com/mateusalgado/IFSC_PROGOO_PROJECT),
 adaptada ao sistema embarcado em C e à arquitetura FreeRTOS.
 
@@ -112,3 +122,9 @@ no [roteiro de entrega](docs/ENTREGA.md).
 [Iniciar leitura: 1. Análise do sistema →](analise.md)
 
 </div>
+
+<!-- docnav:start -->
+[Início](README.md) · [Código](docs/GUIA_ARQUIVOS.md) · [Montagem](docs/HARDWARE.md) · [Apresentação](docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](docs/MIDIA_LINKEDIN.md)
+
+[Índice](docs/INDEX.md) · [Índice →](docs/INDEX.md)
+<!-- docnav:end -->

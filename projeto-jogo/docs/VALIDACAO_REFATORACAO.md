@@ -1,5 +1,11 @@
 # Validação da refatoração didática — 24/11/2026
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Comparação](COMPARACAO_PROFESSOR.md) · [Índice](INDEX.md) · [Créditos →](../referencias/ORIGEM.md)
+<!-- docnav:end -->
+
 Referência anterior: commit `821b5e0`. Código refatorado na branch
 `refactor/rtos-didatico`. Os testes abaixo foram executados localmente, sem
 placa conectada. Não são resultados de uma execução nova do GitHub Actions.
@@ -92,3 +98,9 @@ centralização e polaridade do joystick; medir resposta e fluidez; consultar
 `game_min_free_heap` e `game_late_ticks`. O roteiro está em
 [ENSAIO_FINAL.md](ENSAIO_FINAL.md). Essa etapa pode ser feita no outro PC;
 não é necessária conexão de hardware para reproduzir os testes de host.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Comparação](COMPARACAO_PROFESSOR.md) · [Índice](INDEX.md) · [Créditos →](../referencias/ORIGEM.md)
+<!-- docnav:end -->

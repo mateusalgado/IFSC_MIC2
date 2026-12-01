@@ -1,5 +1,11 @@
 # Buzzer passivo — preparação e teste
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Hardware](HARDWARE.md) · [Índice](INDEX.md) · [Campanha →](CAMPANHA.md)
+<!-- docnav:end -->
+
 Atualização de 01/12/2026: o aluno decidiu incluir áudio novamente. Informou
 buzzer passivo de dois terminais, sem modelo, e disponibilidade de BC547 e
 protoboard. Isso substitui a decisão de entregar sem áudio de 24/11/2026.
@@ -112,3 +118,9 @@ do CubeMX também precisa ser retestada para esta revisão.
 - A variante com áudio não foi gravada. Diagnóstico e campanha silenciosa
   foram gravados/verificados; ver [registro da bancada](BANCADA_2026-12-01.md).
   Nenhum resultado sonoro foi presumido.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Hardware](HARDWARE.md) · [Índice](INDEX.md) · [Campanha →](CAMPANHA.md)
+<!-- docnav:end -->

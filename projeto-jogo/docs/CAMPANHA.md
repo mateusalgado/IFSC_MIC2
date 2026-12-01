@@ -1,5 +1,11 @@
 # Campanha de nove mapas — TUTORIAL v0.4
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Áudio](AUDIO.md) · [Índice](INDEX.md) · [Outra bancada →](../COMECE_AQUI_BANCADA.md)
+<!-- docnav:end -->
+
 Atualizada em **03/11/2026**. O firmware padrão percorre nove mapas,
 três por dificuldade, com resultado de cada fase, avanço pelo joystick,
 pontuação acumulada e vitória final. Identificação na tela: **TUTORIAL v0.4**.
@@ -233,3 +239,9 @@ concordância docente com a entrega sem som e medições para fechar o
 [relatório](RELATORIO.md). O [roteiro de entrega](ENTREGA.md) reúne os documentos
 e evidências necessárias. Buzzer e áudio foram retirados do escopo pelo aluno
 em 24/11/2026. Mascote e animações adicionais são opcionais.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Áudio](AUDIO.md) · [Índice](INDEX.md) · [Outra bancada →](../COMECE_AQUI_BANCADA.md)
+<!-- docnav:end -->

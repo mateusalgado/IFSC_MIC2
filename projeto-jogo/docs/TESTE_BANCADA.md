@@ -1,5 +1,11 @@
 # Diagnóstico opcional de bancada
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Primeiro mapa](PRIMEIRO_MAPA.md) · [Índice](INDEX.md) · [Plano histórico →](PLANO_LABIRINTO.md)
+<!-- docnav:end -->
+
 O build padrão agora é o [jogo de nove mapas](CAMPANHA.md). Para esta
 tela de diagnóstico, usar `--diagnostic` no script ou `APP_DIAGNOSTIC=1` em
 `game_config.h` no CubeIDE, seguido de Clean/Build.
@@ -99,3 +105,9 @@ Essa execução confirmou somente a compilação. Posteriormente, o aluno relato
 gravação e funcionamento do diagnóstico; ver o registro de status acima.
 
 Próximas entregas: [ESCOPO.md](ESCOPO.md).
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Primeiro mapa](PRIMEIRO_MAPA.md) · [Índice](INDEX.md) · [Plano histórico →](PLANO_LABIRINTO.md)
+<!-- docnav:end -->

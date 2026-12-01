@@ -1,5 +1,11 @@
 # Interface e assets — Labirinto de Precisão
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Plano histórico](PLANO_LABIRINTO.md) · [Índice](INDEX.md) · [Comparação →](COMPARACAO_PROFESSOR.md)
+<!-- docnav:end -->
+
 Proposta visual v1, 27/10/2026. O usuário confirmou que pretende uma interface
 bonita e interativa. Este documento planeja a arte; não descreve telas já
 executadas no STM32. A [prévia abaixo](assets/proposta-visual.png) é desenhada em
@@ -164,3 +170,9 @@ visuais, ainda não convertidos em assets finais de produção.
 
 Ordem de execução: layout e fontes existentes → ponto/parede/saída → HUD e
 ícones essenciais → menus/resultados → efeitos locais → mascote opcional.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Plano histórico](PLANO_LABIRINTO.md) · [Índice](INDEX.md) · [Comparação →](COMPARACAO_PROFESSOR.md)
+<!-- docnav:end -->

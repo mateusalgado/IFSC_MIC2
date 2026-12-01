@@ -1,5 +1,11 @@
 # Labirinto de Precisão — plano de implementação
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Diagnóstico](TESTE_BANCADA.md) · [Índice](INDEX.md) · [Plano visual →](PLANO_VISUAL.md)
+<!-- docnav:end -->
+
 > **Atualização de 01/12/2026:** áudio voltou ao escopo. A implementação atual
 > mantém três tarefas: o sequenciador roda na tarefa de jogo e aciona PA8/TIM1.
 > Propostas antigas de quarta tarefa/fila de áudio abaixo são históricas.
@@ -430,3 +436,9 @@ Fora da primeira entrega: geração aleatória, inimigos/IA, física com inérci
 motor, rede, microSD, ranking persistente em Flash e novos modos de jogo. O
 recorde da sessão pode ficar em RAM; persistência exigiria projeto próprio de
 gravação/desgaste e não é necessária para cumprir o enunciado.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Diagnóstico](TESTE_BANCADA.md) · [Índice](INDEX.md) · [Plano visual →](PLANO_VISUAL.md)
+<!-- docnav:end -->

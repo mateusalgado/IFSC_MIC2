@@ -1,5 +1,11 @@
 # Plano de fechamento e bancada — 01/12/2026
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Escopo](ESCOPO.md) · [Índice](INDEX.md) · [Regeneração →](REGENERACAO.md)
+<!-- docnav:end -->
+
 Escopo desta sessão: concluir o que pode ser verificado com STM32F411, ST-LINK,
 display e joystick. O aluno confirmou esses periféricos conectados e decidiu
 montar o buzzer depois. Manter `APP_AUDIO_ENABLED=0` durante esta bancada.
@@ -50,3 +56,9 @@ Resultados consolidados serão registrados em `BANCADA_2026-12-01.md`.
 - [ ] Montagem e validação do buzzer, adiadas pelo aluno.
 
 Resultados e limites da coleta: [BANCADA_2026-12-01.md](BANCADA_2026-12-01.md).
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Escopo](ESCOPO.md) · [Índice](INDEX.md) · [Regeneração →](REGENERACAO.md)
+<!-- docnav:end -->

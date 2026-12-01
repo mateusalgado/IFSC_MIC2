@@ -2,6 +2,12 @@
 
 # Relatório técnico — Labirinto de Precisão
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Resultados físicos](BANCADA_2026-12-01.md) · [Índice](INDEX.md) · [Apresentação →](APRESENTACAO_E_PERGUNTAS.md)
+<!-- docnav:end -->
+
 [Sumário do projeto](../README.md) · [1. Análise](../analise.md) ·
 [2. Projeto](../projeto.md) · [3. Implementação](../implementacao.md) ·
 [4. Testes](../testes.md)
@@ -288,3 +294,9 @@ escalonador. Nenhuma validação sonora é presumida pela compilação da varian
 [Sumário do projeto](../README.md) | [Testes](../testes.md) | [Entrega](ENTREGA.md)
 
 </div>
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Resultados físicos](BANCADA_2026-12-01.md) · [Índice](INDEX.md) · [Apresentação →](APRESENTACAO_E_PERGUNTAS.md)
+<!-- docnav:end -->

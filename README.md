@@ -7,6 +7,10 @@ Materiais, exemplos e projeto da disciplina. O trabalho foi reiniciado em
 
 ## Projetos
 
+**[Abrir o menu completo da documentação do jogo](projeto-jogo/docs/INDEX.md)** ·
+[Guia dos arquivos](projeto-jogo/docs/GUIA_ARQUIVOS.md) ·
+[Vídeo em perspectiva para LinkedIn](projeto-jogo/docs/MIDIA_LINKEDIN.md)
+
 - [Laboratório FreeRTOS no STM32F411](laboratorios/freertos/README.md): 16 exemplos de tarefas,
   prioridades, comunicação, sincronização e interrupções, com USB CDC.
 - [Jogo: Labirinto de Precisão](projeto-jogo/README.md), com nove mapas jogáveis,

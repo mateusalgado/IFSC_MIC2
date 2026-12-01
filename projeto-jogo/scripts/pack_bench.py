@@ -37,7 +37,7 @@ for folder,stem in [('campanha','labirinto-campanha'),('campanha-audio','labirin
         files[rel] = path
         firmwares.append({'path':rel,'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)})
 manifest_path = root/'build/firmware-manifest.json'
-status = subprocess.check_output(['git','status','--short'],cwd=repo,text=True)
+status = subprocess.check_output(['git','status','--short','--',prefix],cwd=repo,text=True)
 manifest = {'generated_utc':datetime.now(timezone.utc).isoformat(),
             'base_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=repo,text=True).strip(),
             'working_tree_changes_included':bool(status.strip()),

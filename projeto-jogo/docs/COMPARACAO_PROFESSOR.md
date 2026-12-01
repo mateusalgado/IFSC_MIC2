@@ -1,5 +1,11 @@
 # Comparação com a base do professor e refatoração didática
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Plano visual](PLANO_VISUAL.md) · [Índice](INDEX.md) · [Validação histórica →](VALIDACAO_REFATORACAO.md)
+<!-- docnav:end -->
+
 Análise e refatoração em **24/11/2026**. A proposta é deixar o programa legível
 para um primeiro projeto com RTOS, preservando a campanha de nove mapas,
 o tutorial e a decisão de não usar buzzer.
@@ -340,3 +346,9 @@ git diff 821b5e0 HEAD -- projeto-jogo/Game_Start2_STM32F411CE/Core
 O primeiro comando mostra o histórico de desenvolvimento sobre a base; o
 segundo isola esta refatoração depois que ela estiver registrada em commit.
 Para alterações ainda não registradas, omita `HEAD` no segundo comando.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Plano visual](PLANO_VISUAL.md) · [Índice](INDEX.md) · [Validação histórica →](VALIDACAO_REFATORACAO.md)
+<!-- docnav:end -->

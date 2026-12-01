@@ -1,5 +1,11 @@
 # Ensaio final — TUTORIAL v0.4 sem buzzer
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Outra bancada](../COMECE_AQUI_BANCADA.md) · [Índice](INDEX.md) · [Resultados físicos →](BANCADA_2026-12-01.md)
+<!-- docnav:end -->
+
 > **01/12/2026:** roteiro histórico da variante silenciosa. Para incluir o buzzer,
 > seguir primeiro [AUDIO.md](AUDIO.md), validar o circuito e usar o binário separado
 > `build/campanha-audio/labirinto-campanha.hex` (**AUDIO v0.5**). Depois repetir
@@ -131,3 +137,9 @@ declaração de que essas informações nunca foram coletadas.
 
 Após o ensaio, preencher [ENTREGA.md](ENTREGA.md) e [RELATORIO.md](RELATORIO.md).
 Não substituir medições por períodos configurados nem por resultados dos testes de host.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Outra bancada](../COMECE_AQUI_BANCADA.md) · [Índice](INDEX.md) · [Resultados físicos →](BANCADA_2026-12-01.md)
+<!-- docnav:end -->

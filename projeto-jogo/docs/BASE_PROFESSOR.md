@@ -1,5 +1,11 @@
 # Leitura técnica de Game_Start2_STM32F411CE
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Vídeo e LinkedIn](MIDIA_LINKEDIN.md) · [Índice](INDEX.md) · [Primeiro mapa →](PRIMEIRO_MAPA.md)
+<!-- docnav:end -->
+
 Inspeção dos arquivos fornecidos em 27/10/2026. As primeiras seções descrevem
 o ZIP original; as alterações atuais estão na seção final de adaptação.
 As ressalvas históricas de clock abaixo foram resolvidas em TUTORIAL v0.4;
@@ -124,3 +130,9 @@ PH0/PH1 foram liberados. Hooks e verificação de bootstrap ficam em USER CODE.
 A geração em cópia controlada e o ajuste de protótipo exigido pelo template
 CubeMX 6.18 estão descritos em [REGENERACAO.md](REGENERACAO.md).
 O [relatório](RELATORIO.md) distingue ensaios, relato físico e medições pendentes.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Vídeo e LinkedIn](MIDIA_LINKEDIN.md) · [Índice](INDEX.md) · [Primeiro mapa →](PRIMEIRO_MAPA.md)
+<!-- docnav:end -->

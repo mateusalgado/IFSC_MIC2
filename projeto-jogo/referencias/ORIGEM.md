@@ -1,5 +1,11 @@
 # Origem dos materiais
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](../docs/GUIA_ARQUIVOS.md) · [Montagem](../docs/HARDWARE.md) · [Apresentação](../docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](../docs/MIDIA_LINKEDIN.md)
+
+[← Validação histórica](../docs/VALIDACAO_REFATORACAO.md) · [Índice](../docs/INDEX.md)
+<!-- docnav:end -->
+
 Fornecidos pelo usuário no workspace MIC2 em 27/10/2026:
 
 - `Game_Start2_STM32F411CE.zip`
@@ -90,3 +96,9 @@ sem atribuir autoria da marca ao aluno ou indicar aprovação institucional.
 Referência institucional: [Identidade Visual do IFSC](https://www.ifsc.edu.br/identidade-visual).
 O nome do aluno foi conferido no README do projeto de referência. O professor de
 MIC2 permanece a confirmar; o nome do docente de PROGOO não foi transplantado.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](../docs/GUIA_ARQUIVOS.md) · [Montagem](../docs/HARDWARE.md) · [Apresentação](../docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](../docs/MIDIA_LINKEDIN.md)
+
+[← Validação histórica](../docs/VALIDACAO_REFATORACAO.md) · [Índice](../docs/INDEX.md)
+<!-- docnav:end -->

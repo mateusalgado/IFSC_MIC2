@@ -2,6 +2,12 @@
 
 # 3. Implementação (C / FreeRTOS)
 
+<!-- docnav:start -->
+[Início](README.md) · [Código](docs/GUIA_ARQUIVOS.md) · [Montagem](docs/HARDWARE.md) · [Apresentação](docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](docs/MIDIA_LINKEDIN.md)
+
+[← Projeto](projeto.md) · [Índice](docs/INDEX.md) · [Testes →](testes.md)
+<!-- docnav:end -->
+
 > Ferramentas, organização das fontes, decisões técnicas, compilação e gravação.
 >
 > Página **3 de 4** · [Sumário](README.md)
@@ -157,3 +163,9 @@ estão na próxima página.
 [Retroceder](projeto.md) | [Sumário](README.md) | **3 / 4** | [Avançar](testes.md)
 
 </div>
+
+<!-- docnav:start -->
+[Início](README.md) · [Código](docs/GUIA_ARQUIVOS.md) · [Montagem](docs/HARDWARE.md) · [Apresentação](docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](docs/MIDIA_LINKEDIN.md)
+
+[← Projeto](projeto.md) · [Índice](docs/INDEX.md) · [Testes →](testes.md)
+<!-- docnav:end -->

@@ -1,5 +1,11 @@
 # Hardware do jogo
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Fluxo e conceitos](FLUXO_E_CONCEITOS.md) · [Índice](INDEX.md) · [Áudio →](AUDIO.md)
+<!-- docnav:end -->
+
 ![Componentes fotografados pelo aluno durante a preparação da montagem](assets/componentes-aluno.png)
 
 Foto fornecida pelo aluno nesta conversa, incorporada em 03/11/2026. Mostra os
@@ -94,3 +100,9 @@ PA8/A8 permanece sem ligação até conferir o circuito do buzzer. O firmware pa
 é o [jogo de nove mapas](CAMPANHA.md); o diagnóstico de
 [TESTE_BANCADA.md](TESTE_BANCADA.md) continua opcional. A pinagem SPI1, ADC e botão
 do professor foi mantida.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Fluxo e conceitos](FLUXO_E_CONCEITOS.md) · [Índice](INDEX.md) · [Áudio →](AUDIO.md)
+<!-- docnav:end -->

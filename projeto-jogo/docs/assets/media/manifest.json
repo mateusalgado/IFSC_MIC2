@@ -1,0 +1,43 @@
+{
+  "duration_seconds": 30,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "source": "actual maze_game.c, game_renderer.c and game_audio.c; scripted input",
+  "sound": "synthesized from Audio_Tick frequencies; not recorded from hardware",
+  "physical_audio_validated": false,
+  "frames": 900,
+  "sample_rate": 48000,
+  "states": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "frequencies_hz": [
+    0,
+    300,
+    880,
+    1047,
+    1319,
+    1320,
+    1568,
+    1800
+  ],
+  "game_source_commit": "a042d889077bb86ed5ed105440658d65f059d22b",
+  "source_sha256": {
+    "maze_game.c": "61f6e43a92dae8e0c5d69d488f0cd1b2c7cef92278fed27c9a08392e97c60e14",
+    "maze_map.c": "7730e134b83cdabeff2ec2f707d2c102c21ec5bf1382065250adec7ba7998670",
+    "maze_mapdata.c": "4c1b67cd2cb5d732a08c325574ba207a3a582940243ade36e61d141761b83a76",
+    "game_renderer.c": "8e469d306be2b2109d94a1eb1d1f7d98aa31445c768835f6add5ba225d9ec225",
+    "game_audio.c": "a9e41448506622df2a3a52e8368052afdb5254be6d59e9d798c50e5752880a35",
+    "fonts.c": "580fef4e7015b54194c8031ebe8bc44bd712f655095bc888ea1f6492c2ae50b7"
+  },
+  "artifact_sha256": {
+    "labirinto-linkedin.mp4": "e880584ef192d5620803f02295479590f209babc12b672f8a61a4ce660189795",
+    "capa-linkedin.jpg": "65179611340e36ff27528c29ebc0b511e137d25ef20d41a2cb7a7e7501ea32a5",
+    "previa-perspectiva.gif": "fcf198e22a950f0256ab77ddb8e63209942dc33526607f8b3c9fde3d18481bfd"
+  }
+}

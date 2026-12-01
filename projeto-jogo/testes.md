@@ -2,6 +2,12 @@
 
 # 4. Testes
 
+<!-- docnav:start -->
+[Início](README.md) · [Código](docs/GUIA_ARQUIVOS.md) · [Montagem](docs/HARDWARE.md) · [Apresentação](docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](docs/MIDIA_LINKEDIN.md)
+
+[← Implementação](implementacao.md) · [Índice](docs/INDEX.md) · [Guia dos arquivos →](docs/GUIA_ARQUIVOS.md)
+<!-- docnav:end -->
+
 > Estratégia, casos verificados, resultados obtidos e pendências de bancada.
 >
 > Página **4 de 4** · [Sumário](README.md)
@@ -127,3 +133,9 @@ O [ensaio final](docs/ENSAIO_FINAL.md) organiza a participação do aluno e as l
 [Retroceder](implementacao.md) | [Sumário](README.md) | **4 / 4** | [Início](README.md)
 
 </div>
+
+<!-- docnav:start -->
+[Início](README.md) · [Código](docs/GUIA_ARQUIVOS.md) · [Montagem](docs/HARDWARE.md) · [Apresentação](docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](docs/MIDIA_LINKEDIN.md)
+
+[← Implementação](implementacao.md) · [Índice](docs/INDEX.md) · [Guia dos arquivos →](docs/GUIA_ARQUIVOS.md)
+<!-- docnav:end -->

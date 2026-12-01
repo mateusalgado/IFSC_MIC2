@@ -2,6 +2,12 @@
 
 # 1. Análise do sistema
 
+<!-- docnav:start -->
+[Início](README.md) · [Código](docs/GUIA_ARQUIVOS.md) · [Montagem](docs/HARDWARE.md) · [Apresentação](docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](docs/MIDIA_LINKEDIN.md)
+
+[← Índice](docs/INDEX.md) · [Índice](docs/INDEX.md) · [Projeto →](projeto.md)
+<!-- docnav:end -->
+
 > Descrição do problema, requisitos, casos de uso e domínio do jogo.
 >
 > Página **1 de 4** · [Sumário](README.md)
@@ -113,3 +119,9 @@ documental de PROGOO foi reaproveitada sem impor classes/herança ao firmware.
 [Retroceder](README.md) | [Sumário](README.md) | **1 / 4** | [Avançar](projeto.md)
 
 </div>
+
+<!-- docnav:start -->
+[Início](README.md) · [Código](docs/GUIA_ARQUIVOS.md) · [Montagem](docs/HARDWARE.md) · [Apresentação](docs/APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](docs/MIDIA_LINKEDIN.md)
+
+[← Índice](docs/INDEX.md) · [Índice](docs/INDEX.md) · [Projeto →](projeto.md)
+<!-- docnav:end -->

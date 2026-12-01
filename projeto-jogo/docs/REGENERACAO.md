@@ -1,5 +1,11 @@
 # Configuração CubeMX e regeneração
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Fechamento](PLANO_FECHAMENTO.md) · [Índice](INDEX.md) · [Vídeo e LinkedIn →](MIDIA_LINKEDIN.md)
+<!-- docnav:end -->
+
 > **01/12/2026 — áudio opcional:** PA8 está reservado no `.ioc` como saída baixa
 > (`AUDIO_PWM`); `buzzer.c` configura TIM1/AF1 quando habilitado. Não adicionar
 > outra inicialização de TIM1 no CubeMX. Preservar `Buzzer_Init`, `Buzzer_Stop`
@@ -129,3 +135,9 @@ A aplicação publicada preserva as bibliotecas originais e os fontes revisados;
 a cópia regenerada é evidência de compatibilidade, não uma substituição indiscriminada
 do projeto. O teste de geração/compilação não comprova execução física da cópia
 regenerada. Essa confirmação deve ser registrada pelo aluno.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Fechamento](PLANO_FECHAMENTO.md) · [Índice](INDEX.md) · [Vídeo e LinkedIn →](MIDIA_LINKEDIN.md)
+<!-- docnav:end -->

@@ -1,5 +1,11 @@
 # Preparação para a apresentação — Labirinto de Precisão
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Relatório](RELATORIO.md) · [Índice](INDEX.md) · [Entrega →](ENTREGA.md)
+<!-- docnav:end -->
+
 Preparado em 01/12/2026 a partir do enunciado, dos slides da disciplina,
 dos exemplos FreeRTOS e do código efetivamente compilado. As perguntas abaixo
 são sugestões de estudo; não são perguntas confirmadas do professor.
@@ -284,3 +290,9 @@ Não dependa de terminar nove mapas ao vivo para começar a explicar a arquitetu
 
 No ZIP portátil, as fontes da disciplina ficam em `referencias/disciplina/`;
 os links `../../materiais` acima se referem à organização do repositório original.
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Relatório](RELATORIO.md) · [Índice](INDEX.md) · [Entrega →](ENTREGA.md)
+<!-- docnav:end -->

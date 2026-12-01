@@ -1,5 +1,11 @@
 # Escopo — Labirinto de Precisão
 
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Entrega](ENTREGA.md) · [Índice](INDEX.md) · [Fechamento →](PLANO_FECHAMENTO.md)
+<!-- docnav:end -->
+
 Atualizado em 01/12/2026. Jogo individual para STM32F411 com FreeRTOS,
 display matricial e joystick. O jogador conduz um ponto por nove mapas,
 três por dificuldade, com vidas, tempo, pontuação, pausa, reinício e tutorial.
@@ -60,3 +66,9 @@ Acrescentar evidências reais ao [relatório](RELATORIO.md).
 
 [Registro de bancada](BANCADA_2026-12-01.md) · [Entrega](ENTREGA.md) ·
 [Arquitetura implementada](../projeto.md) · [Plano histórico](PLANO_LABIRINTO.md).
+
+<!-- docnav:start -->
+[Início](../README.md) · [Código](GUIA_ARQUIVOS.md) · [Montagem](HARDWARE.md) · [Apresentação](APRESENTACAO_E_PERGUNTAS.md) · [Vídeo](MIDIA_LINKEDIN.md)
+
+[← Entrega](ENTREGA.md) · [Índice](INDEX.md) · [Fechamento →](PLANO_FECHAMENTO.md)
+<!-- docnav:end -->
