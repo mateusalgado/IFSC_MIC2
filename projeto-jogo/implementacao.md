@@ -113,9 +113,11 @@ cd IFSC_MIC2/projeto-jogo
 Em um clone existente, atualizar com `git pull --ff-only`, preservando alterações locais.
 
 1. Importar `Game_Start2_STM32F411CE` como projeto existente no STM32CubeIDE.
-2. Manter `APP_DIAGNOSTIC=0`; executar Refresh → Clean → Build.
+2. Manter `APP_DIAGNOSTIC=0`. O padrão `APP_AUDIO_ENABLED=1` habilita som;
+   conferir o circuito PA8/BC547 antes de gravar. Executar Refresh → Clean → Build.
 3. Selecionar o ELF recém-compilado no Run/Debug e gravar com ST-Link.
-4. Soltar o joystick ao iniciar e conferir **TUTORIAL v0.4** na tela inicial.
+4. Soltar o joystick ao iniciar e conferir **AUDIO v0.5** na tela inicial.
+   Para uma compilação silenciosa no IDE, usar `APP_AUDIO_ENABLED=0`.
 
 Não é necessário regenerar para compilar. Alternativa com Python e GNU Arm Embedded:
 

@@ -18,12 +18,14 @@ Fonte: [enunciado](../referencias/Projeto_uC_II_2026_02.pdf).
 ## Decisão atual sobre áudio
 
 Em 01/12/2026, o aluno retomou o requisito de sons, substituindo a decisão de
-24/11 de entregar sem áudio. Buzzer passivo de dois terminais, sem modelo,
+24/11 de entregar sem áudio. O modelo posteriormente informado é PT-3110P,
+piezoelétrico passivo de dois terminais,
 com acionamento por BC547. Sequenciador e PWM PA8/TIM1 estão implementados;
 identificação elétrica, montagem e teste sonoro estão pendentes.
 
-O firmware padrão é silencioso, TUTORIAL v0.4 (`APP_AUDIO_ENABLED=0`). A opção
-`--audio` produz AUDIO v0.5 em pasta separada. Permanecem três tarefas:
+O CubeIDE usa áudio por padrão (`APP_AUDIO_ENABLED=1`, AUDIO v0.5), para
+o teste solicitado pelo aluno. No script, `--audio` produz essa variante;
+sem a opção, gera TUTORIAL v0.4 silencioso em pasta separada. Permanecem três tarefas:
 o sequenciador usa o ciclo da lógica. Ver [AUDIO.md](AUDIO.md).
 
 ## Estado verificado

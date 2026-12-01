@@ -2,8 +2,9 @@
 
 # Entrega — Labirinto de Precisão
 
-Atualizado em 01/12/2026. Firmware padrão **TUTORIAL v0.4**, com instrumentação;
-variante opcional **AUDIO v0.5**, ainda sem validação sonora.
+Atualizado em 01/12/2026. CubeIDE configurado para **AUDIO v0.5**, ainda sem
+validação sonora. O pacote mantém **TUTORIAL v0.4** silencioso separado; o script
+seleciona áudio somente com `--audio`. Ambas as campanhas possuem instrumentação.
 
 [Sumário](../README.md) · [Relatório](RELATORIO.md) ·
 [Perguntas e roteiro para o professor](APRESENTACAO_E_PERGUNTAS.md).

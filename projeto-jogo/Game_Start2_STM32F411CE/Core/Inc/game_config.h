@@ -5,8 +5,9 @@
 #define APP_DIAGNOSTIC 0
 #endif
 #ifndef APP_AUDIO_ENABLED
-/* Habilitar somente depois de montar/validar o circuito de acionamento. */
-#define APP_AUDIO_ENABLED 0
+/* CubeIDE: audio habilitado para bancada com circuito PA8/BC547 montado.
+ * build_base.py seleciona explicitamente audio ou campanha silenciosa. */
+#define APP_AUDIO_ENABLED 1
 #endif
 #if APP_AUDIO_ENABLED && !APP_DIAGNOSTIC
 #define GAME_VERSION "AUDIO v0.5"

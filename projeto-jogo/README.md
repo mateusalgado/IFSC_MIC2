@@ -10,7 +10,7 @@
 > Instituição: Instituto Federal de Santa Catarina<br>
 > Professor: identificação a confirmar para a entrega.
 >
-> Firmware: **TUTORIAL v0.4** · Documentação atualizada em **01/12/2026**.
+> Firmware no CubeIDE: **AUDIO v0.5** · Documentação atualizada em **01/12/2026**.
 
 ---
 
@@ -82,8 +82,10 @@ Ver [plano de fechamento](docs/PLANO_FECHAMENTO.md) e
 **Áudio retomado em 01/12/2026:** preparado suporte opcional a buzzer passivo
 por PWM no A8, com BC547 previsto para o acionamento. O componente informado
 tem dois terminais e não possui modelo. Circuito e teste sonoro continuam
-pendentes; o firmware padrão permanece silencioso. A variante com áudio usa
-`--audio` e mostra **AUDIO v0.5**. Ver [preparação do buzzer](docs/AUDIO.md).
+pendentes. Para o teste solicitado, o CubeIDE agora compila **AUDIO v0.5**
+por padrão (`APP_AUDIO_ENABLED=1`). Pelo script, usar `--audio`; sem essa opção,
+`build/campanha/` continua silencioso. O modelo informado posteriormente foi
+**PT-3110P**, piezoelétrico de acionamento externo. Ver [preparação do buzzer](docs/AUDIO.md).
 Essa decisão substitui o escopo sem áudio citado nos registros de novembro abaixo.
 
 **Refatoração didática em 24/11/2026:** módulos de entrada, regras, tarefas,

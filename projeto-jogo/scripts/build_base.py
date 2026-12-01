@@ -34,8 +34,8 @@ target = ['-mcpu=cortex-m4', '-mthumb', '-mfpu=fpv4-sp-d16', '-mfloat-abi=hard']
 options = target + ['-std=gnu11', '-O0', '-g3', '-Wall', '-DDEBUG', '-DUSE_HAL_DRIVER',
                     '-DSTM32F411xE', '-ffunction-sections', '-fdata-sections', '--specs=nano.specs']
 options += [f'-DAPP_DIAGNOSTIC={int(args.diagnostic)}']
-if args.audio:
-    options += ['-DAPP_AUDIO_ENABLED=1']
+# Keep each named artifact independent of the CubeIDE default in the header.
+options += [f'-DAPP_AUDIO_ENABLED={int(args.audio)}']
 options += [f'-I{path}' for path in include]
 objects = []
 for number, source in enumerate(sources):

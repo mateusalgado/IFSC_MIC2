@@ -5,7 +5,7 @@ registros reais da bancada de 01/12/2026. O ZIP gerado neste PC inclui também
 o backup da placa; pacotes do GitHub Actions não possuem esse backup local.
 
 **Comece com o jogo silencioso.** O áudio está preparado, mas a montagem do buzzer
-passivo sem modelo e seu circuito com BC547 ainda precisam de validação física.
+passivo PT-3110P e seu circuito com BC547 ainda precisam de validação física.
 
 ## O que levar
 
@@ -77,8 +77,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\bancada.ps1 -Grava
 Cada pasta contém ELF com símbolos de debug e BIN correspondente. Os hashes
 estão em `build/firmware-manifest.json`. O projeto para importar no CubeIDE é
 `Game_Start2_STM32F411CE`, sem copiar para outro workspace se quiser editar a
-mesma pasta. Para recompilar áudio pelo IDE, definir `APP_AUDIO_ENABLED=1` em
-`Core/Inc/game_config.h`; o padrão permanece zero.
+mesma pasta. O CubeIDE agora usa `APP_AUDIO_ENABLED=1` em
+`Core/Inc/game_config.h`: Clean/Build gera **AUDIO v0.5**. Para compilar sem som
+pelo IDE, definir zero. O script seleciona explicitamente cada variante; sem
+`--audio`, continua produzindo a campanha silenciosa.
 
 ## Pinagem e pendências físicas
 

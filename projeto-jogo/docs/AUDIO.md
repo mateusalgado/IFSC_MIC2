@@ -3,7 +3,12 @@
 Atualização de 01/12/2026: o aluno decidiu incluir áudio novamente. Informou
 buzzer passivo de dois terminais, sem modelo, e disponibilidade de BC547 e
 protoboard. Isso substitui a decisão de entregar sem áudio de 24/11/2026.
-O componente ainda não tem tensão, consumo ou tecnologia identificados.
+Posteriormente, o aluno informou **PT-3110P**. A ficha Mallory desse modelo
+especifica piezoelétrico de acionamento externo, referência de 5 Vp-p com onda
+quadrada de 50%, ressonância de 1100 ± 500 Hz e capacitância de 48 nF ±30%.
+Fonte: [ficha PT-3110P](https://www.state-elec.com/STORE/PDF/PT-3110P.pdf).
+Para esse modelo, usar o ramo piezoelétrico abaixo, com resistor de descarga
+em paralelo. O ensaio inicial em 3,3 V não garante o volume especificado a 5 Vp-p.
 Não houve montagem observada, gravação ou teste sonoro desta versão.
 
 ## Circuito a conferir antes de energizar
@@ -63,9 +68,11 @@ e o fabricante antes de usar a posição física das pernas. Montar sem alimenta
   de TIM1 e troca A8 para AF1 apenas quando o áudio está habilitado. Não habilitar
   TIM1 também pelo CubeMX. TIM4 permanece como base de tempo HAL.
 
-Por padrão, `APP_AUDIO_ENABLED=0`: o pino fica baixo. Depois de validar o circuito,
-usar `--audio` no script ou definir `APP_AUDIO_ENABLED=1` em `game_config.h` para
-compilar no CubeIDE. A variante habilitada mostra **AUDIO v0.5** na tela inicial.
+Para o teste solicitado, o CubeIDE agora usa `APP_AUDIO_ENABLED=1` em
+`game_config.h`: a variante mostra **AUDIO v0.5** na tela inicial. Conferir o
+circuito antes de gravar. O script continua selecionando explicitamente as
+variantes: `--audio` habilita som; sem a opção, gera o jogo silencioso.
+Para silenciar uma compilação pelo IDE, definir `APP_AUDIO_ENABLED=0`.
 
 ```sh
 python3 scripts/check_config.py
