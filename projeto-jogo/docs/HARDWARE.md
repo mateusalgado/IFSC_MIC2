@@ -81,7 +81,8 @@ tolerância de determinados GPIOs a 5 V se aplique ao ADC. Referência:
 
 O áudio foi retomado em 01/12/2026. **PA8/A8 controla o circuito do BC547**;
 não alimentar o buzzer desconhecido diretamente pelo GPIO. O firmware com som
-é uma variante opcional, desabilitada por padrão até validar a montagem.
+está habilitado no padrão atual do CubeIDE para o teste solicitado. O script
+e os pacotes mantêm uma variante silenciosa separada; conferir o circuito antes de gravar áudio.
 Ver [circuito proposto, componentes e testes](AUDIO.md).
 
 ## Preparação da bancada

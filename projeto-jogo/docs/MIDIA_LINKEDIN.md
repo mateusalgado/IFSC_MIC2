@@ -6,13 +6,37 @@
 [← Regeneração](REGENERACAO.md) · [Índice](INDEX.md) · [Base do professor →](BASE_PROFESSOR.md)
 <!-- docnav:end -->
 
-Vídeo vertical de **30 segundos, 1080×1920, 30 fps**, com jogo em perspectiva,
-indicador dos efeitos sonoros e áudio sincronizado. Preparado para anexar
+Três versões de **30 segundos e 30 fps**, com áudio sincronizado: só a tela,
+eletrônica em perspectiva e apresentação vertical. Preparadas para anexar
 manualmente a uma postagem; nenhuma publicação no LinkedIn foi realizada.
 
 [![Capa do vídeo do Labirinto de Precisão](assets/media/capa-linkedin.jpg)](assets/media/labirinto-linkedin.mp4)
 
 ## Arquivos prontos
+
+### Novas versões: somente tela e eletrônica em perspectiva
+
+- **[Somente a tela do jogo, com áudio](assets/media/labirinto-so-tela.mp4)**:
+  30 segundos, 1280×1024, 30 fps. Sem título, moldura ou textos externos;
+  pixels do renderizador ampliados mantendo a proporção 160×128.
+- **[LCD e componentes em perspectiva, com áudio](assets/media/labirinto-eletronica.mp4)**:
+  30 segundos, 1920×1080, 30 fps. TFT vermelho, placa STM32, joystick e
+  protoboard com buzzer/BC547 ilustrados; câmera suave, joystick animado pela
+  entrada simulada e ondas junto ao buzzer quando o sequenciador produz som.
+- [Capa da eletrônica](assets/media/capa-eletronica.jpg) ·
+  [Capa só da tela](assets/media/capa-so-tela.png) ·
+  [Manifesto das variantes](assets/media/manifest-variantes.json).
+
+[![Montagem ilustrativa em perspectiva](assets/media/capa-eletronica.jpg)](assets/media/labirinto-eletronica.mp4)
+
+O vídeo da eletrônica usa a foto dos componentes como referência de aparência,
+sem reproduzir sua disposição física final. Fios, escala e protoboard são
+ilustrativos, não um esquema para montagem. A ligação real deve seguir
+[HARDWARE.md](HARDWARE.md) e [AUDIO.md](AUDIO.md). A versão só da tela remove os
+avisos visuais para manter apenas o jogo; ao publicá-la, manter na legenda a
+informação de que é execução do código no computador com áudio sintetizado.
+
+### Versão vertical para apresentação
 
 - **[Baixar MP4 com áudio](assets/media/labirinto-linkedin.mp4)** — abra o arquivo
   no GitHub e use o botão de download/arquivo bruto para salvar e enviar ao LinkedIn.
@@ -88,6 +112,18 @@ Os arquivos finais ficam em `docs/assets/media/`. `trace.csv`, `tones.csv` e
 `media-manifest.json` em `build/media/` permitem conferir estados e áudio.
 O exportador exige 900 quadros e verifica colisão, pausa, resultado e avanço
 de mapa antes de encerrar. Isso valida o roteiro simulado, não o hardware.
+
+Depois de gerar esses intermediários, criar as duas novas variantes:
+
+```sh
+python3 scripts/media/render_electronics.py
+```
+
+Para revisar um quadro da montagem ilustrativa antes de renderizar:
+
+```sh
+python3 scripts/media/render_electronics.py --preview 12
+```
 
 ## Como publicar
 

@@ -34,6 +34,10 @@ O GIF é uma prévia silenciosa. O [MP4 de 30 segundos](assets/media/labirinto-l
 tem sons sintetizados a partir do sequenciador do projeto. A montagem ilustrada
 é conceitual; não é filmagem da placa nem validação acústica do buzzer.
 
+Também disponíveis: **[só a tela](assets/media/labirinto-so-tela.mp4)** e
+**[LCD com os componentes em perspectiva](assets/media/labirinto-eletronica.mp4)**,
+ambos com áudio. [Comparar versões e baixar capas](MIDIA_LINKEDIN.md).
+
 ## Guias atuais
 
 1. [Análise e requisitos](../analise.md)

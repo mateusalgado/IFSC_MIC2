@@ -202,6 +202,8 @@ distinguir período e duração. Inclui preempções; não é WCET garantido.
 - [export_game.c](../scripts/media/export_game.c) e
   [render_video.py](../scripts/media/render_video.py): executam o código no host e
   produzem o vídeo em perspectiva com som sintetizado. Não simulam hardware/RTOS.
+- [render_electronics.py](../scripts/media/render_electronics.py): produz a versão
+  só da tela e a montagem ilustrativa em perspectiva, a partir dos mesmos quadros e sons.
 
 ## Ordem sugerida para abrir no CubeIDE
 

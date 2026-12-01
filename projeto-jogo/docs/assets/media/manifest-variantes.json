@@ -1,0 +1,20 @@
+{
+  "duration_seconds": 30,
+  "fps": 30,
+  "screen_resolution": [
+    1280,
+    1024
+  ],
+  "electronics_resolution": [
+    1920,
+    1080
+  ],
+  "source": "Same actual C frames and synthesized sequencer audio as labirinto-linkedin.mp4",
+  "electronics": "Conceptual illustrated layout; not a wiring diagram or physical recording",
+  "artifacts": {
+    "labirinto-so-tela.mp4": "1ecc5928596cda9db32f923bb93a9a61a3e70fecddd9cfc017791740912f29ab",
+    "labirinto-eletronica.mp4": "f7d5b67e0c520e8a2b0a98727296e72ab9e5127142c7943900cbd6512dad80d4",
+    "capa-eletronica.jpg": "34ec0bd114b8085b2931d3808db4ca0c738bc8d3028a407f32f061d9d36fc9d3",
+    "capa-so-tela.png": "a3f3950d0c4670ad338ca94445f4c1d6d13dbce81f1cbe8a54664fc61919f59d"
+  }
+}
